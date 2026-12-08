@@ -56,19 +56,19 @@ Welcome to the unofficial community hub for the **Indie Language** (Indie Script
 * **Stock screener.** Fundamentals and price data for about 5,000 US stocks, as a table, a list or a heatmap.
 * **Community.** Posts with live charts, a feed, shared screeners and a mobile platform for alerts on the go.
 
-Platform guides live in the [official TakeProfit docs](https://takeprofit.com/docs/guide/getting-started/Overview).
+Platform guides live in the [official TakeProfit docs](https://charting.com/docs/guide/getting-started/Overview).
 
 ## What is Indie?
 
 ![Indie Script Ide + Panel](image-2.png)
 
-**Indie** is a technical-analysis programming language and runtime designed by [TakeProfit](https://takeprofit.com). Every built-in indicator on the platform is written in Indie, and you can fork any of them. It is:
+**Indie** is a technical-analysis programming language and runtime designed by [TakeProfit](https://charting.com). Every built-in indicator on the platform is written in Indie, and you can fork any of them. It is:
 
 * **Pythonic.** A subset of Python (`def`, `class`, `if`, `for`, `import`) plus decorators such as `@indicator`, `@param` and `@plot`.
 * **Server-side.** Your code runs sandboxed on TakeProfit servers, so a heavy indicator over a long history never freezes the browser tab, and alerts keep watching with every tab closed.
 * **Indicator- and strategy-first.** Plot, mark, draw, place orders and backtest from one language.
 * **Typed series.** A single value (`float`) and a series with history (`SeriesF`, `MutSeriesF`) are different types, which keeps bar-by-bar logic explicit.
-* **Moving fast.** The language is versioned: this site is checked against **Indie v5.19**. See the [changelog](https://takeprofit.com/docs/indie/Changelog) for what changed.
+* **Moving fast.** The language is versioned: this site is checked against **Indie v5.19**. See the [changelog](https://charting.com/docs/indie/Changelog) for what changed.
 
 ## Key features
 
@@ -139,10 +139,10 @@ If you are coming from **TradingView's Pine Script™**, Indie feels familiar in
 ## Indie Script language resources
 
 <div class="md-links md-links-2">
-  <a class="md-link" href="https://takeprofit.com/docs/indie/Overview"><strong>Official Indie docs</strong><span>The reference for the language</span></a>
-  <a class="md-link" href="https://takeprofit.com/docs/indie/Library-reference-overview"><strong>Library reference</strong><span>Every package, class and decorator</span></a>
-  <a class="md-link" href="https://takeprofit.com/docs/indie/Changelog"><strong>Changelog</strong><span>Language versions and migrations</span></a>
-  <a class="md-link" href="https://takeprofit.com/docs/indie/Code-examples/built-in-indicators"><strong>Built-in indicator code</strong><span>Source of the platform's own indicators</span></a>
+  <a class="md-link" href="https://charting.com/docs/indie/Overview"><strong>Official Indie docs</strong><span>The reference for the language</span></a>
+  <a class="md-link" href="https://charting.com/docs/indie/Library-reference-overview"><strong>Library reference</strong><span>Every package, class and decorator</span></a>
+  <a class="md-link" href="https://charting.com/docs/indie/Changelog"><strong>Changelog</strong><span>Language versions and migrations</span></a>
+  <a class="md-link" href="https://charting.com/docs/indie/Code-examples/built-in-indicators"><strong>Built-in indicator code</strong><span>Source of the platform's own indicators</span></a>
 </div>
 
 ## Learn on this site
@@ -158,7 +158,7 @@ If you are coming from **TradingView's Pine Script™**, Indie feels familiar in
 
 <div class="md-links">
   <a class="md-link" href="{{ '/indicators/' | relative_url }}"><strong>Indicator catalog</strong><span>Indie and Pine source side by side, by category</span></a>
-  <a class="md-link" href="https://takeprofit.com/indicators"><strong>Community indicators</strong><span>The TakeProfit Marketplace</span></a>
+  <a class="md-link" href="https://charting.com/indicators"><strong>Community indicators</strong><span>The TakeProfit Marketplace</span></a>
   <a class="md-link" href="https://github.com/pavkopavlo/Indie-language-code-examples/tree/master/indicators"><strong>Educational examples</strong><span>Small indicators for learning, on GitHub</span></a>
 </div>
 
@@ -169,7 +169,7 @@ If you are coming from **TradingView's Pine Script™**, Indie feels familiar in
   <a class="md-link" href="https://www.reddit.com/r/IndieLang/"><strong>Reddit r/IndieLang</strong><span>Indie language discussions</span></a>
   <a class="md-link" href="https://www.reddit.com/r/TakeProfit/"><strong>Reddit r/TakeProfit</strong><span>The platform community</span></a>
   <a class="md-link" href="https://stackoverflow.com/questions/tagged/indie"><strong>Stack Overflow [indie]</strong><span>Questions and solutions</span></a>
-  <a class="md-link" href="https://takeprofit.com/feed"><strong>Platform community feed</strong><span>Posts with live charts</span></a>
+  <a class="md-link" href="https://charting.com/feed"><strong>Platform community feed</strong><span>Posts with live charts</span></a>
   <a class="md-link" href="https://www.reddit.com/r/IndieLang/comments/1j4xss4/stepbystep_guide_rewriting_indicators_from_pine/"><strong>Rewriting indicators from Pine</strong><span>A step-by-step community guide</span></a>
 </div>
 
