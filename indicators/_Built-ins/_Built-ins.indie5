@@ -1,7 +1,7 @@
 #Education purposes
 #Indie 5 Built-in indicators
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#accumulation%2Fdistribution)Accumulation/Distribution
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#accumulation%2Fdistribution)Accumulation/Distribution
 
 Accumulation/Distribution
 
@@ -18,7 +18,7 @@ def Main(self):
     return CumSum.new(Mfv.new())[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#advance%2Fdecline-ratio-bars)Advance/Decline Ratio (Bars)
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#advance%2Fdecline-ratio-bars)Advance/Decline Ratio (Bars)
 
 Advance/Decline Ratio (Bars)
 
@@ -49,7 +49,7 @@ def Main(self, length):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#arnaud-legoux-moving-average)Arnaud Legoux Moving Average
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#arnaud-legoux-moving-average)Arnaud Legoux Moving Average
 
 Arnaud Legoux Moving Average
 
@@ -79,7 +79,7 @@ def Main(self, window_size, offset, sigma):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#aroon)Aroon
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#aroon)Aroon
 
 Aroon
 
@@ -104,7 +104,7 @@ def Main(self, length):
     return down, up
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#average-day-range)Average Day Range
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#average-day-range)Average Day Range
 
 Average Day Range
 
@@ -124,7 +124,7 @@ def Main(self, length):
     return sma_high[0] - sma_low[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#average-directional-index)Average Directional Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#average-directional-index)Average Directional Index
 
 Average Directional Index
 
@@ -144,7 +144,7 @@ def Main(self, adx_len, di_len):
     return adx[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#average-true-range)Average True Range
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#average-true-range)Average True Range
 
 Average True Range
 
@@ -163,7 +163,7 @@ def Main(self, length, smoothing):
     return Atr.new(length, smoothing)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#awesome-oscillator)Awesome Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#awesome-oscillator)Awesome Oscillator
 
 Awesome Oscillator
 
@@ -184,7 +184,7 @@ def Main(self):
     return plot.Columns(ao[0], color=c)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#balance-of-power)Balance of Power
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#balance-of-power)Balance of Power
 
 Balance of Power
 
@@ -204,7 +204,7 @@ def Main(self):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands)Bollinger Bands
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands)Bollinger Bands
 
 Bollinger Bands
 
@@ -234,7 +234,7 @@ def Main(self, length, src, mult, offset):
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands-%25b)Bollinger Bands %B
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands-%25b)Bollinger Bands %B
 
 Bollinger Bands %B
 
@@ -261,7 +261,7 @@ def Main(self, length, src, mult):
     return bbr
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands-width)Bollinger Bands Width
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands-width)Bollinger Bands Width
 
 Bollinger Bands Width
 
@@ -286,7 +286,7 @@ def Main(self, length, src, mult):
     return bww
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#bull-bear-power)Bull Bear Power
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#bull-bear-power)Bull Bear Power
 
 Bull Bear Power
 
@@ -306,7 +306,7 @@ def Main(self, length):
     return bull_power + bear_power
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#chaikin-money-flow)Chaikin Money Flow
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#chaikin-money-flow)Chaikin Money Flow
 
 Chaikin Money Flow
 
@@ -332,7 +332,7 @@ def Main(self, length):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#chaikin-oscillator)Chaikin Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#chaikin-oscillator)Chaikin Oscillator
 
 Chaikin Oscillator
 
@@ -354,7 +354,7 @@ def Main(self, fast_length, slow_length):
     return ch_osc
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#chande-kroll-stop)Chande Kroll Stop
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#chande-kroll-stop)Chande Kroll Stop
 
 Chande Kroll Stop
 
@@ -380,7 +380,7 @@ def Main(self, p, x, q):
     return stop_long[0], stop_short[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#chande-momentum-oscillator)Chande Momentum Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#chande-momentum-oscillator)Chande Momentum Oscillator
 
 Chande Momentum Oscillator
 
@@ -412,7 +412,7 @@ def Main(self, length, src):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#chop-zone)Chop Zone
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#chop-zone)Chop Zone
 
 Chop Zone
 
@@ -477,7 +477,7 @@ def Main(self):
     return plot.Columns(1, color=chop_zone_color)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#choppiness-index)Choppiness Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#choppiness-index)Choppiness Index
 
 Choppiness Index
 
@@ -503,7 +503,7 @@ def Main(self, length, offset):
     return plot.Line(res, offset=offset)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#commodity-channel-index)Commodity Channel Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#commodity-channel-index)Commodity Channel Index
 
 Commodity Channel Index
 
@@ -525,7 +525,7 @@ def Main(self, length, src):
     # TODO: implement smoothing when display.none is supported
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#connors-rsi)Connors RSI
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#connors-rsi)Connors RSI
 
 Connors RSI
 
@@ -569,7 +569,7 @@ def Main(self, len_rsi, len_up_down, len_roc):
     return (rsi + ud_rsi + pr) / 3
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#coppock-curve)Coppock Curve
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#coppock-curve)Coppock Curve
 
 Coppock Curve
 
@@ -592,7 +592,7 @@ def Main(self, wma_length, long_roc_length, short_roc_length):
     return curve
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#correlation-coefficient)Correlation Coefficient
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#correlation-coefficient)Correlation Coefficient
 
 Correlation Coefficient
 
@@ -627,7 +627,7 @@ class Main(MainContext):
         return corr[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#double-ema)Double EMA
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#double-ema)Double EMA
 
 Double EMA
 
@@ -648,7 +648,7 @@ def Main(self, length, src):
     return 2 * ema1[0] - ema2[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#detrended-price-oscillator)Detrended Price Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#detrended-price-oscillator)Detrended Price Oscillator
 
 Detrended Price Oscillator
 
@@ -671,7 +671,7 @@ def Main(self, length, centered):
     return plot.Line(dpo, offset=-bars_back if centered else 0)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#directional-movement-index)Directional Movement Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#directional-movement-index)Directional Movement Index
 
 Directional Movement Index
 
@@ -693,7 +693,7 @@ def Main(self, adx_len, di_len):
     return minus[0], adx[0], plus[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#donchian-channels)Donchian Channels
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#donchian-channels)Donchian Channels
 
 Donchian Channels
 
@@ -717,7 +717,7 @@ def Main(self, length):
     return lower[0], basis[0], upper[0], plot.Fill()
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#ease-of-movement)Ease of Movement
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#ease-of-movement)Ease of Movement
 
 Ease of Movement
 
@@ -740,7 +740,7 @@ def Main(self, length, divisor):
     return Sma.new(MutSeriesF.new(eom), length)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#elders-force-index)Elders Force Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#elders-force-index)Elders Force Index
 
 Elders Force Index
 
@@ -760,7 +760,7 @@ def Main(self, length):
     return Ema.new(MutSeriesF.new(efi), length)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#exponential-moving-average)Exponential Moving Average
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#exponential-moving-average)Exponential Moving Average
 
 Exponential Moving Average
 
@@ -782,7 +782,7 @@ def Main(self, length, src, offset):
     # TODO: implement smoothing when display.none is supported
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#envelope)Envelope
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#envelope)Envelope
 
 Envelope
 
@@ -814,7 +814,7 @@ def Main(self, length, percent, src, exponential):
     return lower, basis, upper, plot.Fill()
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#fisher-transform)Fisher Transform
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#fisher-transform)Fisher Transform
 
 Fisher Transform
 
@@ -861,7 +861,7 @@ def Main(self, length):
     return fish[0], fish[1]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#hull-moving-average)Hull Moving Average
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#hull-moving-average)Hull Moving Average
 
 Hull Moving Average
 
@@ -883,7 +883,7 @@ def Main(self, length, src):
     return Wma.new(MutSeriesF.new(2 * wma_l2 - wma_l), floor(sqrt(length)))[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#ichimoku-cloud)Ichimoku Cloud
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#ichimoku-cloud)Ichimoku Cloud
 
 Ichimoku Cloud
 
@@ -928,7 +928,7 @@ def Main(self, conversion_periods, base_periods, lagging_span_2_periods, displac
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#keltner-channels)Keltner Channels
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#keltner-channels)Keltner Channels
 
 Keltner Channels
 
@@ -965,7 +965,7 @@ def Main(self, length, mult, src, exp, bands_style, atr_length):
     return lower, ma, upper, plot.Fill()
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#klinger-oscillator)Klinger Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#klinger-oscillator)Klinger Oscillator
 
 Klinger Oscillator
 
@@ -986,7 +986,7 @@ def Main(self):
     return kvo[0], sig[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#know-sure-thing)Know Sure Thing
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#know-sure-thing)Know Sure Thing
 
 Know Sure Thing
 
@@ -1024,7 +1024,7 @@ def Main(self, roc_len1, roc_len2, roc_len3, roc_len4, sma_len1, sma_len2, sma_l
     return kst, sig
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#moving-average-ribbon)Moving Average Ribbon
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#moving-average-ribbon)Moving Average Ribbon
 
 Moving Average Ribbon
 
@@ -1071,7 +1071,7 @@ def Main(self, ma1, ma1_type, ma1_source, ma1_length, \
            ma4_val if ma4 else nan
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#moving-average-convergence-divergence)Moving Average Convergence Divergence
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#moving-average-convergence-divergence)Moving Average Convergence Divergence
 
 Moving Average Convergence Divergence
 
@@ -1119,7 +1119,7 @@ def Main(self, fast_length, slow_length, src, signal_length, sma_source, sma_sig
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#mass-index)Mass Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#mass-index)Mass Index
 
 Mass Index
 
@@ -1144,7 +1144,7 @@ def Main(self, length):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#mcginley-dynamic)McGinley Dynamic
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#mcginley-dynamic)McGinley Dynamic
 
 McGinley Dynamic
 
@@ -1170,7 +1170,7 @@ def Main(self, length):
     return mg[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#median)Median
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#median)Median
 
 Median
 
@@ -1208,7 +1208,7 @@ def Main(self, src, length, atr_length, atr_mult):
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#momentum)Momentum
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#momentum)Momentum
 
 Momentum
 
@@ -1227,7 +1227,7 @@ def Main(self, length, src):
     return Change.new(src, length)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#money-flow-index)Money Flow Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#money-flow-index)Money Flow Index
 
 Money Flow Index
 
@@ -1258,7 +1258,7 @@ def Main(self, length, src):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#net-volume)Net Volume
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#net-volume)Net Volume
 
 Net Volume
 
@@ -1275,7 +1275,7 @@ def Main(self):
     return NetVolume.new(self.close)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#on-balance-volume)On Balance Volume
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#on-balance-volume)On Balance Volume
 
 On Balance Volume
 
@@ -1293,7 +1293,7 @@ def Main(self):
     # TODO: implement smoothing when display.none is supported
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#price-oscillator)Price Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#price-oscillator)Price Oscillator
 
 Price Oscillator
 
@@ -1326,7 +1326,7 @@ def Main(self, short_len, long_len, src, exponential):
     return po
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#price-volume-trend)Price Volume Trend
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#price-volume-trend)Price Volume Trend
 
 Price Volume Trend
 
@@ -1347,7 +1347,7 @@ def Main(self):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#rate-of-change)Rate Of Change
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#rate-of-change)Rate Of Change
 
 Rate Of Change
 
@@ -1367,7 +1367,7 @@ def Main(self, length, src):
     return Roc.new(src, length)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#relative-vigor-index)Relative Vigor Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#relative-vigor-index)Relative Vigor Index
 
 Relative Vigor Index
 
@@ -1399,7 +1399,7 @@ def Main(self, length, offset):
     return plot.Line(rvi, offset=offset), plot.Line(sig, offset=offset)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#relative-volatility-index)Relative Volatility Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#relative-volatility-index)Relative Volatility Index
 
 Relative Volatility Index
 
@@ -1451,7 +1451,7 @@ def Main(self, length, offset, ma_type, ma_length, bb_mult):
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#relative-strength-index)Relative Strength Index
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#relative-strength-index)Relative Strength Index
 
 Relative Strength Index
 
@@ -1491,7 +1491,7 @@ def Main(self, rsi_length, src, ma_type, ma_length, bb_mult):
     return rsi_ma[0], rsi[0], bb_lower, bb_upper, plot.Fill()
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#simple-moving-average)Simple Moving Average
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#simple-moving-average)Simple Moving Average
 
 Simple Moving Average
 
@@ -1513,7 +1513,7 @@ def Main(self, length, src, offset):
     # TODO: implement smoothing when display.none is supported
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#smi-ergodic-indicator)SMI Ergodic Indicator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#smi-ergodic-indicator)SMI Ergodic Indicator
 
 SMI Ergodic Indicator
 
@@ -1535,7 +1535,7 @@ def Main(self, long_len, short_len, signal_len):
     return tsi[0], Ema.new(tsi, signal_len)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#smi-ergodic-oscillator)SMI Ergodic Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#smi-ergodic-oscillator)SMI Ergodic Oscillator
 
 SMI Ergodic Oscillator
 
@@ -1556,7 +1556,7 @@ def Main(self, long_len, short_len, signal_len):
     return tsi[0] - Ema.new(tsi, signal_len)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#smoothed-moving-average)Smoothed Moving Average
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#smoothed-moving-average)Smoothed Moving Average
 
 Smoothed Moving Average
 
@@ -1575,7 +1575,7 @@ def Main(self, length, src):
     return Rma.new(src, length)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#stochastic-oscillator)Stochastic Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#stochastic-oscillator)Stochastic Oscillator
 
 Stochastic Oscillator
 
@@ -1600,7 +1600,7 @@ def Main(self, k_length, k_smoothing, d_smoothing):
     return k[0], d[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#stochastic-rsi)Stochastic RSI
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#stochastic-rsi)Stochastic RSI
 
 Stochastic RSI
 
@@ -1628,7 +1628,7 @@ def Main(self, k_smoothing, d_smoothing, rsi_length, k_length, src):
     return k[0], d[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#supertrend)Supertrend
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#supertrend)Supertrend
 
 Supertrend
 
@@ -1657,7 +1657,7 @@ def Main(self, factor, atr_period, ma_algorithm):
     return middle, st_down, st_up, plot.Fill(), plot.Fill()
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#triple-ema)Triple EMA
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#triple-ema)Triple EMA
 
 Triple EMA
 
@@ -1679,7 +1679,7 @@ def Main(self, length, src):
     return 3 * (ema1[0] - ema2[0]) + ema3[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#trix)TRIX
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#trix)TRIX
 
 TRIX
 
@@ -1699,7 +1699,7 @@ def Main(self, length):
     return 10000 * Change.new(Ema.new(Ema.new(Ema.new(MutSeriesF.new(log(self.close[0])), length), length), length))[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#true-strength-indicator)True Strength Indicator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#true-strength-indicator)True Strength Indicator
 
 True Strength Indicator
 
@@ -1722,7 +1722,7 @@ def Main(self, long_len, short_len, signal_len):
     return 100 * tsi[0], 100 * Ema.new(tsi, signal_len)[0]
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#ultimate-oscillator)Ultimate Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#ultimate-oscillator)Ultimate Oscillator
 
 Ultimate Oscillator
 
@@ -1760,7 +1760,7 @@ def Main(self, fast_len, middle_len, slow_len):
     return 100 * (4 * avg7 + 2 * avg14 + avg28) / 7
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#volume-oscillator)Volume Oscillator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#volume-oscillator)Volume Oscillator
 
 Volume Oscillator
 
@@ -1786,7 +1786,7 @@ def Main(self, short_len, long_len):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#vortex-indicator)Vortex Indicator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#vortex-indicator)Vortex Indicator
 
 Vortex Indicator
 
@@ -1813,7 +1813,7 @@ def Main(self, length):
     return vim, vip
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#volume-weighted-average-price)Volume Weighted Average Price
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#volume-weighted-average-price)Volume Weighted Average Price
 
 Volume Weighted Average Price
 
@@ -1844,7 +1844,7 @@ def Main(self, src, anchor, offset):
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#volume-moving-average-weighted)Volume Moving Average Weighted
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#volume-moving-average-weighted)Volume Moving Average Weighted
 
 Volume Moving Average Weighted
 
@@ -1865,7 +1865,7 @@ def Main(self, length, src, offset):
     return plot.Line(result[0], offset=offset)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#williams-alligator)Williams Alligator
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#williams-alligator)Williams Alligator
 
 Williams Alligator
 
@@ -1898,7 +1898,7 @@ def Main(self, jaw_period, teeth_period, lips_period, jaw_offset, teeth_offset, 
     )
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#williams-percent-range)Williams Percent Range
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#williams-percent-range)Williams Percent Range
 
 Williams Percent Range
 
@@ -1925,7 +1925,7 @@ def Main(self, length, src):
     return res
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#moving-average-weighted)Moving Average Weighted
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#moving-average-weighted)Moving Average Weighted
 
 Moving Average Weighted
 
@@ -1946,7 +1946,7 @@ def Main(self, length, src, offset):
     return plot.Line(result[0], offset=offset)
 ```
 
-## [​](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#woodies-cci)Woodies CCI
+## [​](https://charting.com/docs/indie/Code-examples/built-in-indicators#woodies-cci)Woodies CCI
 
 Woodies CCI
 

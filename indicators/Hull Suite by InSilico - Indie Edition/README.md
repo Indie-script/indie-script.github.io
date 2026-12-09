@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
@@ -13,7 +13,7 @@
 | **Original license** | See the header of the Pine file |
 | **Original source** | [Hull Suite by InSilico - Indie Edition.pinescript4](Hull%20Suite%20by%20InSilico%20-%20Indie%20Edition.pinescript4) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/hull-suite-by-insilico-indie-edition-97) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/hull-suite-by-insilico-indie-edition-97) |
 | **Source file** | [Hull Suite by InSilico - Indie Edition.indie5](Hull%20Suite%20by%20InSilico%20-%20Indie%20Edition.indie5) |
 
 ## Overview
@@ -336,7 +336,7 @@ This Indie script is a derivative work of **Hull Suite by InSilico** on TradingV
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/hull-suite-by-insilico-indie-edition-97).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/hull-suite-by-insilico-indie-edition-97).
 
 ```python
 # indie:lang_version = 5

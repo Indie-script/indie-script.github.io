@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original** | Original: HalfTrend by everget (Pine Script v6) |
 | **License** | GPL-3.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/halftrend-indicator-43) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/halftrend-indicator-43) |
 | **Source file** | [HalfTrend Indicator.indie5](HalfTrend%20Indicator.indie5) |
 
 ## Overview
@@ -219,7 +219,7 @@ No, the HalfTrend indicator does not repaint. All calculations use only current 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/halftrend-indicator-43).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/halftrend-indicator-43).
 
 ```python
 # indie:lang_version = 5

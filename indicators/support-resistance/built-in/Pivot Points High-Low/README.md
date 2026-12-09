@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Built-in indicator |
 | **Author** | TakeProfit |
 | **License** | MIT |
-| **Documentation** | [Built-in indicators](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#pivot-points-high%2Flow) |
+| **Documentation** | [Built-in indicators](https://charting.com/docs/indie/Code-examples/built-in-indicators#pivot-points-high%2Flow) |
 | **Source file** | [Pivot Points High-Low.indie5](Pivot%20Points%20High-Low.indie5) |
 
 ## Overview

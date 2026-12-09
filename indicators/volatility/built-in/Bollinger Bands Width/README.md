@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Built-in indicator |
 | **Author** | TakeProfit |
 | **License** | MIT |
-| **Documentation** | [Built-in indicators](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands-width) |
+| **Documentation** | [Built-in indicators](https://charting.com/docs/indie/Code-examples/built-in-indicators#bollinger-bands-width) |
 | **Source file** | [Bollinger Bands Width.indie5](Bollinger%20Bands%20Width.indie5) |
 
 ## Overview

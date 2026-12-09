@@ -183,5 +183,5 @@ plot(arch_vol_annual, color=color.red, title="ARCH Volatility")
 **Sources**: [repo](https://github.com/Indie-script/indie-script.github.io/tree/main/indicators/Advanced%20Volatility%20And%20Risk-adjusted%20Return%20Indicator)
 
 **License**: CC BY-NC 4.0 (Educational use)
-**Documentation**: [Indie Language Wiki](https://takeprofit.com/docs/indie/What-is-Indie)
+**Documentation**: [Indie Language Wiki](https://charting.com/docs/indie/What-is-Indie)
 **Contributions**: Open-source @ \*Created for the TakeProfit.com Community by **Pavel Medd**

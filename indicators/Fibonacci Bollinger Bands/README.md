@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/script/qIKR3tbN-Fibonacci-Bollinger-Bands/ The author of the original indicator is @Rashad |
 | **License** | MPL-2.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/fibonacci-bollinger-bands-93) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/fibonacci-bollinger-bands-93) |
 | **Source file** | [Fibonacci Bollinger Bands.indie5](Fibonacci%20Bollinger%20Bands.indie5) |
 
 ## Overview
@@ -184,7 +184,7 @@ The inner bands use color.WHITE(0.5) to create semi-transparent lines that are l
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/fibonacci-bollinger-bands-93).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/fibonacci-bollinger-bands-93).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/script/qIKR3tbN-Fibonacci-Bollinger-Bands/

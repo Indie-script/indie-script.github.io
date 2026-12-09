@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @traderx on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/adx-di-wilder-plus-17) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/adx-di-wilder-plus-17) |
 | **Source file** | [ADX + DI (Wilder Plus).indie5](ADX%20+%20DI%20(Wilder%20Plus).indie5) |
 
 ## Overview
@@ -132,7 +132,7 @@ The script draws reference levels at 20, 25, and 40 with the titles Weak Trend, 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/adx-di-wilder-plus-17).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/adx-di-wilder-plus-17).
 
 ```python
 # indie:lang_version = 5

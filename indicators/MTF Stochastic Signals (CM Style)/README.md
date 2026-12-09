@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original (TradingView)** | [CM Stochastic Multi-TimeFrame](https://www.tradingview.com/script/Wylw98ue-CM-Stochastic-Multi-TimeFrame/) by ChrisMoody |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mtf-stochastic-signals-cm-style-76) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mtf-stochastic-signals-cm-style-76) |
 | **Source file** | [MTF Stochastic Signals (CM Style).indie5](MTF%20Stochastic%20Signals%20(CM%20Style).indie5) |
 
 ## Overview
@@ -223,7 +223,7 @@ This Indie script is a derivative work of **CM Stochastic Multi-TimeFrame by Chr
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mtf-stochastic-signals-cm-style-76).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mtf-stochastic-signals-cm-style-76).
 
 ```python
 # indie:lang_version = 5

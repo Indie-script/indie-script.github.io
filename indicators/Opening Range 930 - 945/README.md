@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @USERNAME_NOT_SET on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/opening-range-9-30-9-45-8) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/opening-range-9-30-9-45-8) |
 | **Source file** | [Opening Range 930 - 945.indie5](Opening%20Range%20930%20-%20945.indie5) |
 
 ## Overview
@@ -236,7 +236,7 @@ If no visible bar has a NY time between 9:30 and 9:45, `_or_valid` remains `Fals
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/opening-range-9-30-9-45-8).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/opening-range-9-30-9-45-8).
 
 ```python
 # indie:lang_version = 5

@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/awesome-accelerator-zone-oscillator-38) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/awesome-accelerator-zone-oscillator-38) |
 | **Source file** | [Awesome - Accelerator - Zone Oscillator.indie5](Awesome%20-%20Accelerator%20-%20Zone%20Oscillator.indie5) |
 
 ## Overview
@@ -182,7 +182,7 @@ The `hideZone` parameter defaults to `True` to reduce visual clutter, as the Zon
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/awesome-accelerator-zone-oscillator-38).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/awesome-accelerator-zone-oscillator-38).
 
 ```python
 # indie:lang_version = 5

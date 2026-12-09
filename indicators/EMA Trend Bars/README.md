@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/ema-trend-bars-5) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/ema-trend-bars-5) |
 | **Source file** | [EMA Trend Bars.indie5](EMA%20Trend%20Bars.indie5) |
 
 ## Overview
@@ -136,7 +136,7 @@ Inspired by the idea of ChrisMoody's EMA Trend Bars. Not affiliated with or endo
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/ema-trend-bars-5).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/ema-trend-bars-5).
 
 ```python
 # indie:lang_version = 5

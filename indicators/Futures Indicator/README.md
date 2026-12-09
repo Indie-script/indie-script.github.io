@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @eric_duplaix on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/futures-indicator-66) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/futures-indicator-66) |
 | **Source file** | [Futures Indicator.indie5](Futures%20Indicator.indie5) |
 
 ## Overview
@@ -215,7 +215,7 @@ Yes. Nothing in the code is futures-specific; the dashboard works on any instrum
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/futures-indicator-66).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/futures-indicator-66).
 
 ```python
 # indie:lang_version = 5

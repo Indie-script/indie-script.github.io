@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @pavelmedd on TakeProfit |
 | **Original** | Inspired by the original concept by © alexgrover Indie version rewritten and enhanced by Pavel Medd |
 | **License** | CC BY-NC-SA 4.0, non-commercial (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/dynamic-andean-oscillator-5) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/dynamic-andean-oscillator-5) |
 | **Source file** | [Dynamic Andean Oscillator.indie5](Dynamic%20Andean%20Oscillator.indie5) |
 
 ## Overview
@@ -192,7 +192,7 @@ Yes, the plot decorators accept parameters like color and line_width. You can ch
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/dynamic-andean-oscillator-5).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/dynamic-andean-oscillator-5).
 
 ```python
 # This work is licensed under the Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)

@@ -8,7 +8,7 @@ category: trend
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator, port from Pine Script |
 | **Original** | Scalping PullBack Tool R1.1 by JustUncleL (Pine Script v4) |

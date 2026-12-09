@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Built-in indicator |
 | **Author** | TakeProfit |
 | **License** | MIT |
-| **Documentation** | [Built-in indicators](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#parabolic-stop-and-reverse) |
+| **Documentation** | [Built-in indicators](https://charting.com/docs/indie/Code-examples/built-in-indicators#parabolic-stop-and-reverse) |
 | **Source file** | [Parabolic Stop And Reverse.indie5](Parabolic%20Stop%20And%20Reverse.indie5) |
 
 ## Overview

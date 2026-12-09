@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/median-algorithm-written-with-indie-v4-classes-8) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/median-algorithm-written-with-indie-v4-classes-8) |
 | **Source file** | [Median Algorithm (written with Indie v4 classes).indie5](Median%20Algorithm%20(written%20with%20Indie%20v4%20classes).indie5) |
 
 ## Overview
@@ -170,7 +170,7 @@ Yes, by using `sec_context` or `calc_on` decorators (not shown in this code). Th
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/median-algorithm-written-with-indie-v4-classes-8).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/median-algorithm-written-with-indie-v4-classes-8).
 
 ```python
 # indie:lang_version = 5

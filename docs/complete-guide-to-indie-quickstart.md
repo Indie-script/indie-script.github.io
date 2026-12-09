@@ -3,7 +3,7 @@
 Indie is the scripting language of the TakeProfit platform. It is a Python-style language for writing indicators and trading strategies that run on TakeProfit servers and draw on your charts. This guide takes you from a three-line indicator to a backtestable strategy, with every example checked against the current language.
 
 > [!NOTE]
-> This is an unofficial community guide. The official documentation lives at [takeprofit.com/docs/indie](https://takeprofit.com/docs/indie/What-is-Indie).
+> This is an unofficial community guide. The official documentation lives at [takeprofit.com/docs/indie](https://charting.com/docs/indie/What-is-Indie).
 
 ---
 
@@ -11,7 +11,7 @@ Indie is the scripting language of the TakeProfit platform. It is a Python-style
 
 Indie is a technical analysis language and runtime built into the TakeProfit platform. Every built-in indicator on the platform is written in Indie, and you can open the source of any open-source indicator in the IDE and work on your own copy.
 
-Syntactically, Indie is a subset of Python plus a layer of decorators such as `@indicator`, `@param.int` and `@plot.line`. If you can read Python, you can read Indie. There are some differences in semantics, such as how `Optional` works and which standard-library modules are available. They are listed in [Language differences with Python](https://takeprofit.com/docs/indie/Language-differences-with-Python).
+Syntactically, Indie is a subset of Python plus a layer of decorators such as `@indicator`, `@param.int` and `@plot.line`. If you can read Python, you can read Indie. There are some differences in semantics, such as how `Optional` works and which standard-library modules are available. They are listed in [Language differences with Python](https://charting.com/docs/indie/Language-differences-with-Python).
 
 > [!NOTE]
 > Indie is its own language, not Python. Code copied from Python libraries (numpy, pandas) or from Pine Script will not compile as is.
@@ -23,7 +23,7 @@ Syntactically, Indie is a subset of Python plus a layer of decorators such as `@
 - **Nothing is a black box.** Built-in indicators are open source. Reading working code is often the fastest way to learn.
 - **Publishable.** A finished indicator can be published to the Marketplace, free or paid.
 
-The official [Why Indie](https://takeprofit.com/docs/indie/Why-Indie) page covers the reasoning in more detail, including when you do not need a language at all.
+The official [Why Indie](https://charting.com/docs/indie/Why-Indie) page covers the reasoning in more detail, including when you do not need a language at all.
 
 ## What you can build
 
@@ -34,11 +34,11 @@ The official [Why Indie](https://takeprofit.com/docs/indie/Why-Indie) page cover
 - **Your own data.** A public HTTPS CSV file (since v5.18) or a live WebSocket/SSE feed (since v5.19) can be read as candles, typed rows or a series. Scripts that use external data cannot be published to the Marketplace.
 - **Trading sessions.** Schedules with time zones and exceptions, so a rule can apply only inside a session.
 
-See [What you can build](https://takeprofit.com/docs/indie/What-you-can-build) in the official docs for one example of each.
+See [What you can build](https://charting.com/docs/indie/What-you-can-build) in the official docs for one example of each.
 
 ## Where you write code
 
-Indie code is written in the **Indicators Code Editor** (IDE) widget. Add the widget to your workspace, open a chart, paste the code and press **Add to Chart**. The editor keeps version history, and a **Publish** button is available once the script is saved under your indicators. Details are in the [IDE guide](https://takeprofit.com/docs/guide/platform/ide-widget/IDE-overview).
+Indie code is written in the **Indicators Code Editor** (IDE) widget. Add the widget to your workspace, open a chart, paste the code and press **Add to Chart**. The editor keeps version history, and a **Publish** button is available once the script is saved under your indicators. Details are in the [IDE guide](https://charting.com/docs/guide/platform/ide-widget/IDE-overview).
 
 You can also describe an indicator in plain language and let an AI assistant write and compile it. See [Vibe-Coding Indie Indicators with AI and MCP](Vibe-Coding%20Indie%20Indicators%20AI%20with%20MCP.html).
 
@@ -111,7 +111,7 @@ def Main(self, fast_length, slow_length):
 - The values in the returned tuple match the plot decorators in order: slow line, fast line, fill.
 - `@plot.fill('slow', 'fast')` fills the area between the two plots by their `id`. A `@plot.fill` decorator always needs a matching `plot.Fill()` in the return.
 - `color.GREEN(0.3)` is the same color with 0.3 opacity.
-- Levels and bands are declared with static `@level` and `@band` decorators and need no return value. See [Fills, levels, and bands](https://takeprofit.com/docs/indie/Plotting-and-drawing/Fills-levels-and-bands).
+- Levels and bands are declared with static `@level` and `@band` decorators and need no return value. See [Fills, levels, and bands](https://charting.com/docs/indie/Plotting-and-drawing/Fills-levels-and-bands).
 
 ## Example 3: a signal with markers
 
@@ -150,7 +150,7 @@ def Main(self, fast_length, slow_length):
 
 - A cross is detected by comparing the current bar with the previous one (`[0]` and `[1]`).
 - `plot.MarkerDisplayOptions` hides the marker value from the status line and the price axis.
-- Other plot types follow the same pattern: `@plot.columns`, `@plot.histogram`, `@plot.steps` and `@plot.bar_color` (to color the candles themselves). See [Data plotting](https://takeprofit.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc).
+- Other plot types follow the same pattern: `@plot.columns`, `@plot.histogram`, `@plot.steps` and `@plot.bar_color` (to color the candles themselves). See [Data plotting](https://charting.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc).
 
 ## Example 4: a minimal strategy
 
@@ -187,10 +187,10 @@ def Main(self, fast_length, slow_length, order_size):
 
 - `place_order(...).submit()` builds and sends an order. The builder also supports limit and stop prices, take profit and stop loss. Orders can be amended and cancelled.
 - Adding `abs(pos)` to the size reverses an existing position in one order.
-- The strategy runs in a built-in exchange emulator for backtesting and forward-testing on real-time bars. Open it in the [Strategy tester](https://takeprofit.com/docs/guide/platform/backtesting-widget/backtest-widget) to see the report.
+- The strategy runs in a built-in exchange emulator for backtesting and forward-testing on real-time bars. Open it in the [Strategy tester](https://charting.com/docs/guide/platform/backtesting-widget/backtest-widget) to see the report.
 - A backtest is a simulation. Results depend on the data, the settings and the assumptions of the emulator, and past results do not predict future ones.
 
-Next: [Strategies overview](https://takeprofit.com/docs/indie/Strategies/Strategies-overview), [Orders](https://takeprofit.com/docs/indie/Strategies/Orders) and [Strategy mechanics](https://takeprofit.com/docs/indie/Strategies/Strategy-mechanics).
+Next: [Strategies overview](https://charting.com/docs/indie/Strategies/Strategies-overview), [Orders](https://charting.com/docs/indie/Strategies/Orders) and [Strategy mechanics](https://charting.com/docs/indie/Strategies/Strategy-mechanics).
 
 ## Other instruments, timeframes and your own data
 
@@ -239,11 +239,11 @@ class Main(MainContext):
 ```
 
 > [!IMPORTANT]
-> `example.com/candles.csv` is a placeholder. The file must be reachable over public HTTPS and follow the documented format. Indie code does not do network I/O itself: TakeProfit servers fetch and validate the file. See [External data overview](https://takeprofit.com/docs/indie/External-data/External-data-overview), [CSV format and limits](https://takeprofit.com/docs/indie/External-data/CSV-format-and-limits) and [Live data from a feed](https://takeprofit.com/docs/indie/External-data/Live-data-from-a-feed).
+> `example.com/candles.csv` is a placeholder. The file must be reachable over public HTTPS and follow the documented format. Indie code does not do network I/O itself: TakeProfit servers fetch and validate the file. See [External data overview](https://charting.com/docs/indie/External-data/External-data-overview), [CSV format and limits](https://charting.com/docs/indie/External-data/CSV-format-and-limits) and [Live data from a feed](https://charting.com/docs/indie/External-data/Live-data-from-a-feed).
 
 ## Publishing
 
-When a script is ready, save it under your indicators in the IDE and use **Publish** to list it in the [Marketplace](https://takeprofit.com/indicators). You choose whether it is free or paid by subscription. The publishing flow, pricing options and revenue terms are described on the official [Sell your indicators](https://takeprofit.com/docs/guide/monetization-tools/Sell-your-indicators) page.
+When a script is ready, save it under your indicators in the IDE and use **Publish** to list it in the [Marketplace](https://charting.com/indicators). You choose whether it is free or paid by subscription. The publishing flow, pricing options and revenue terms are described on the official [Sell your indicators](https://charting.com/docs/guide/monetization-tools/Sell-your-indicators) page.
 
 Scripts that use external CSV or feed data cannot be published. They stay private to your account.
 
@@ -257,8 +257,8 @@ Scripts that use external CSV or feed data cannot be published. They stay privat
 
 ## Where to go next
 
-- [Official Quick start](https://takeprofit.com/docs/indie/Quick-start): the same ground in the official style.
-- [Library reference](https://takeprofit.com/docs/indie/Library-reference-overview): packages, classes and decorators.
-- [Code examples](https://takeprofit.com/docs/indie/Code-examples/educational-indicators): longer indicators and strategies.
-- [Indie changelog](https://takeprofit.com/docs/indie/Changelog): what changed in each version.
+- [Official Quick start](https://charting.com/docs/indie/Quick-start): the same ground in the official style.
+- [Library reference](https://charting.com/docs/indie/Library-reference-overview): packages, classes and decorators.
+- [Code examples](https://charting.com/docs/indie/Code-examples/educational-indicators): longer indicators and strategies.
+- [Indie changelog](https://charting.com/docs/indie/Changelog): what changed in each version.
 - [Pine Script to Indie cheat sheet](/docs/) and [FAQ](indie-FAQ.html) on this site.

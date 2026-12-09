@@ -114,7 +114,7 @@ plot(support1, color=color.green, title="Support 1")
 
 ```python
 #education purpose
-#created by @insurgent https://takeprofit.com/@insurgent
+#created by @insurgent https://charting.com/@insurgent
 # indie:lang_version = 5
 from indie import indicator, plot, color
 
@@ -151,7 +151,7 @@ def Main(self):
 
 ```
 //@version=5
-//created by @insurgent https://takeprofit.com/@insurgent
+//created by @insurgent https://charting.com/@insurgent
 indicator("Pivot Points", overlay=true)
 
 pivot = (high[1] + low[1] + close[1]) / 3

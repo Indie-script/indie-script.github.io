@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Candlestick patterns |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/triangle-wedge-breakout-pro-59) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/triangle-wedge-breakout-pro-59) |
 | **Source file** | [Triangle & Wedge Breakout Pro.indie5](Triangle%20&%20Wedge%20Breakout%20Pro.indie5) |
 
 ## Overview
@@ -370,7 +370,7 @@ Yes, but adjust the 'Max Bars Lookback' and 'Min Pattern Length' to suit the tim
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/triangle-wedge-breakout-pro-59).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/triangle-wedge-breakout-pro-59).
 
 ```python
 # indie:lang_version = 5

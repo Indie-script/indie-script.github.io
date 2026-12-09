@@ -216,7 +216,7 @@ The Heikin Ashi Trend Channel Advanced indicator demonstrates how Indie's Python
 ## Full Indie Script implementation
 ```
 #education purpose
-#created by @insurgent https://takeprofit.com/@insurgent
+#created by @insurgent https://charting.com/@insurgent
 # indie:lang_version = 5
 import math
 from indie import indicator, param, plot, color, MutSeriesF, Optional

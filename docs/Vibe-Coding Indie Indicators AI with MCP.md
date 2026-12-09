@@ -3,7 +3,7 @@
 The TakeProfit MCP server connects AI assistants such as Claude, Codex, Cursor and VS Code to the Indie® compiler, the documentation, your private scripts, alerts, watchlists and backtests. You describe the indicator or strategy in plain words, and the assistant writes the code, compiles it on the real runtime and fixes its own errors before handing it over.
 
 > [!NOTE]
-> This is an unofficial community guide. The official setup guide is the [MCP Server Setup Guide](https://takeprofit.com/docs/guide/platform/ai-assistant/Mcp-server-guide).
+> This is an unofficial community guide. The official setup guide is the [MCP Server Setup Guide](https://charting.com/docs/guide/platform/ai-assistant/Mcp-server-guide).
 
 ---
 
@@ -108,11 +108,11 @@ Ask the assistant:
 - `Get the Indie docs TOC using TakeProfit MCP.`
 - `Generate an SMA indicator in Indie and validate it using TakeProfit MCP.`
 
-If the tools run, you are connected. Then paste the resulting code into the [indicator code editor](https://takeprofit.com/docs/guide/platform/ide-widget/IDE-overview) on the platform to see it on a chart.
+If the tools run, you are connected. Then paste the resulting code into the [indicator code editor](https://charting.com/docs/guide/platform/ide-widget/IDE-overview) on the platform to see it on a chart.
 
 ## What the assistant can call
 
-The tool names below are those exposed by the server at the time of writing. The set grows between releases, so check the [Indie changelog](https://takeprofit.com/docs/indie/Changelog) for additions.
+The tool names below are those exposed by the server at the time of writing. The set grows between releases, so check the [Indie changelog](https://charting.com/docs/indie/Changelog) for additions.
 
 | Area | Tools |
 | - | - |
@@ -186,7 +186,7 @@ Then run it again with the fast SMA at 9 instead of 20 and compare the two.
 4. **You review the code.** Ask the assistant to explain it line by line. The code is yours to read and judge.
 5. **Save and test on a chart.** Ask the assistant to save the script to your platform scripts, or paste it into the IDE and press **Add to Chart**.
 6. **Iterate in plain language.** Ask for a parameter, a color change or an extra condition. If the script is a strategy, ask for a backtest and tune from the report.
-7. **Optionally add an alert or publish.** Alerts can be set on a saved private indicator without publishing it. Marketplace publishing is done in the IDE, see [Sell your indicators](https://takeprofit.com/docs/guide/monetization-tools/Sell-your-indicators).
+7. **Optionally add an alert or publish.** Alerts can be set on a saved private indicator without publishing it. Marketplace publishing is done in the IDE, see [Sell your indicators](https://charting.com/docs/guide/monetization-tools/Sell-your-indicators).
 
 ## What the result looks like
 
@@ -252,8 +252,8 @@ A few things worth noticing, and worth checking in anything an assistant generat
 
 ## Links
 
-- [MCP Server Setup Guide](https://takeprofit.com/docs/guide/platform/ai-assistant/Mcp-server-guide): official, with screenshots and the full tool descriptions.
-- [AI assistant in the IDE](https://takeprofit.com/docs/guide/platform/ai-assistant/AI-assistant-IDE): the built-in assistant, which also converts scripts from Pine Script or MQL5.
-- [Alerts via AI (MCP)](https://takeprofit.com/docs/guide/alerts/Alerts-overview#creating-alerts-via-ai-mcp): alert management details.
+- [MCP Server Setup Guide](https://charting.com/docs/guide/platform/ai-assistant/Mcp-server-guide): official, with screenshots and the full tool descriptions.
+- [AI assistant in the IDE](https://charting.com/docs/guide/platform/ai-assistant/AI-assistant-IDE): the built-in assistant, which also converts scripts from Pine Script or MQL5.
+- [Alerts via AI (MCP)](https://charting.com/docs/guide/alerts/Alerts-overview#creating-alerts-via-ai-mcp): alert management details.
 - [Indie Quickstart](complete-guide-to-indie-quickstart.html): the language basics in this guide's style.
 - [Pine Script to Indie cheat sheet](/docs/): a syntax comparison for conversions.

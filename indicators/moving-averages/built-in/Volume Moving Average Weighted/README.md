@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Built-in indicator |
 | **Author** | TakeProfit |
 | **License** | MIT |
-| **Documentation** | [Built-in indicators](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#volume-moving-average-weighted) |
+| **Documentation** | [Built-in indicators](https://charting.com/docs/indie/Code-examples/built-in-indicators#volume-moving-average-weighted) |
 | **Source file** | [Volume Moving Average Weighted.indie5](Volume%20Moving%20Average%20Weighted.indie5) |
 
 ## Overview

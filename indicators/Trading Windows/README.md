@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @nightranger on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/trading-windows-33) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/trading-windows-33) |
 | **Source file** | [Trading Windows.indie5](Trading%20Windows.indie5) |
 
 ## Overview
@@ -326,7 +326,7 @@ Yes, the indicator works on any intraday timeframe. It automatically detects the
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/trading-windows-33).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/trading-windows-33).
 
 ```python
 # Copyright (c) 2025 @nightranger. All rights reserved.

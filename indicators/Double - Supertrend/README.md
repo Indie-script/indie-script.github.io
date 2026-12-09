@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @reinner on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/double-supertrend-45) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/double-supertrend-45) |
 | **Source file** | [Double - Supertrend.indie5](Double%20-%20Supertrend.indie5) |
 
 ## Overview
@@ -162,7 +162,7 @@ Yes, modify the color arguments in the @plot.line decorators (e.g., change color
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/double-supertrend-45).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/double-supertrend-45).
 
 ```python
 # indie:lang_version = 5

@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @USERNAME_NOT_SET on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/kaufman-adaptive-moving-average-dual-kama-59) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/kaufman-adaptive-moving-average-dual-kama-59) |
 | **Source file** | [kaufman Adaptive Moving Average dual KAMA.indie5](kaufman%20Adaptive%20Moving%20Average%20dual%20KAMA.indie5) |
 
 ## Overview
@@ -203,7 +203,7 @@ During the initial bars (before enough data for the ER period), the KAMA values 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/kaufman-adaptive-moving-average-dual-kama-59).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/kaufman-adaptive-moving-average-dual-kama-59).
 
 ```python
 # Copyright (c) 2026 @sukunabtc. All rights reserved.

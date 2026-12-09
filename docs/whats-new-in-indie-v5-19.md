@@ -7,7 +7,7 @@ description: "Indie v5.19.0 adds candles plots, live data feeds (sources.DataFee
 Indie v5.19.0 lets an indicator draw its own candles next to the chart candles, read live records from a WebSocket or SSE server through `sources.DataFeed`, and build colors from `#RRGGBB` strings with `color.hex()`. This page walks through each feature with a complete script you can paste into the IDE, plus a runnable feed server in Python.
 
 > [!NOTE]
-> The source of record is the official [Indie changelog](https://takeprofit.com/docs/indie/Changelog). Every listing below was compiled on the platform. What exactly was checked, and what was not, is listed in [How this was checked](#how-this-was-checked).
+> The source of record is the official [Indie changelog](https://charting.com/docs/indie/Changelog). Every listing below was compiled on the platform. What exactly was checked, and what was not, is listed in [How this was checked](#how-this-was-checked).
 
 ---
 
@@ -54,7 +54,7 @@ How it works:
 - The indicator has no `overlay_main_pane=True`, so it gets its own pane under the chart. Add the argument to draw on top of the chart candles instead.
 - `up_color` and `down_color` set the default body colors. When they are omitted, the plot uses the chart candle colors. A returned `plot.Candles` can override `color`, `wick_color`, `border_color` and `offset` for a single bar. If any of the four OHLC values is `NaN`, that candle is not drawn.
 
-Reference: [`@candles()`](https://takeprofit.com/docs/indie/Library-reference/package-indie-plot#decor_candles), [`Candles`](https://takeprofit.com/docs/indie/Library-reference/package-indie-plot#class_Candles), [Data plotting](https://takeprofit.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc#candles).
+Reference: [`@candles()`](https://charting.com/docs/indie/Library-reference/package-indie-plot#decor_candles), [`Candles`](https://charting.com/docs/indie/Library-reference/package-indie-plot#class_Candles), [Data plotting](https://charting.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc#candles).
 
 ## Hex colors: one color input, a translucent fill
 
@@ -92,7 +92,7 @@ Two details that cost time:
 - `@plot.fill('lower', 'upper')` refers to the plot **ids** (the first argument of `@plot.line`), not to the titles. Using titles fails with `Series output with id1=Lower not found`.
 - Only the six-digit form is valid. The reference says that shorthand `#1E9`, eight-digit `#1E90FF80` and strings without `#` compile but stop the indicator at runtime with `invalid hex color: expected #RRGGBB`. When a literal `'#1E9'` was used as the default of a `@param.color`, the platform's validation rejected the script already at compile time with that same message. Either way, write six digits and put transparency in the alpha call.
 
-Reference: [`color.hex()`](https://takeprofit.com/docs/indie/Library-reference/package-indie-color#func_hex).
+Reference: [`color.hex()`](https://charting.com/docs/indie/Library-reference/package-indie-color#func_hex).
 
 ## Live data feed: a model signal from your own server
 
@@ -259,13 +259,13 @@ The first connection the platform opens to your feed carries a `replay_count` re
 - A break between the platform and your server is not repaired: the platform reconnects and resumes with live records, so records published during the outage are lost.
 - A failed feed stops the indicator with a code. The ones you will meet first: `external_feed_gone` (the server sent an error frame or answers 404 or 410), `external_feed_auth_failed` (401 or 403), `external_feed_bad_response` (a record that fails conversion to the schema, or is too large) and `external_feed_replay_interrupted` (a date-window run where the answer stopped without `replay_done`).
 
-Reference: [Live data from a feed](https://takeprofit.com/docs/indie/External-data/Live-data-from-a-feed) and [Feed protocol and limits](https://takeprofit.com/docs/indie/External-data/Feed-protocol-and-limits).
+Reference: [Live data from a feed](https://charting.com/docs/indie/External-data/Live-data-from-a-feed) and [Feed protocol and limits](https://charting.com/docs/indie/External-data/Feed-protocol-and-limits).
 
 ## Also in v5.19
 
 - **Second-based timeframes in inputs.** `@param.time_frame` now accepts second-based timeframes.
-- **Private scripts and alerts in MCP.** The MCP server works with your own scripts and alerts, not only the public catalog. See [Your private scripts](https://takeprofit.com/docs/guide/platform/ai-assistant/Mcp-server-guide#your-private-scripts) and our guide to [AI coding with MCP](/docs/Vibe-Coding%20Indie%20Indicators%20AI%20with%20MCP.html).
-- **Codex sign-in.** The Codex setup includes a `codex mcp login takeprofit` step, and Codex is listed among the supported MCP clients. See [Codex CLI integration](https://takeprofit.com/docs/guide/platform/ai-assistant/Mcp-server-guide#codex-cli-integration).
+- **Private scripts and alerts in MCP.** The MCP server works with your own scripts and alerts, not only the public catalog. See [Your private scripts](https://charting.com/docs/guide/platform/ai-assistant/Mcp-server-guide#your-private-scripts) and our guide to [AI coding with MCP](/docs/Vibe-Coding%20Indie%20Indicators%20AI%20with%20MCP.html).
+- **Codex sign-in.** The Codex setup includes a `codex mcp login takeprofit` step, and Codex is listed among the supported MCP clients. See [Codex CLI integration](https://charting.com/docs/guide/platform/ai-assistant/Mcp-server-guide#codex-cli-integration).
 - **Fixes.** TPO and volume fixes in the script runner, updating an indicator from the update button on its pill, and the **New script** button in the IDE.
 
 ## How this was checked

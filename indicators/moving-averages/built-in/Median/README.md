@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Built-in indicator |
 | **Author** | TakeProfit |
 | **License** | MIT |
-| **Documentation** | [Built-in indicators](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators#median) |
+| **Documentation** | [Built-in indicators](https://charting.com/docs/indie/Code-examples/built-in-indicators#median) |
 | **Source file** | [Median.indie5](Median.indie5) |
 
 ## Overview

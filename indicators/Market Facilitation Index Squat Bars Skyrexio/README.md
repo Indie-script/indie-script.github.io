@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator |
 | **Author** | @skyrexio on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/market-facilitation-index-squat-bars-skyrexio-18) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/market-facilitation-index-squat-bars-skyrexio-18) |
 | **Source file** | [Market Facilitation Index Squat Bars Skyrexio.indie5](Market%20Facilitation%20Index%20Squat%20Bars%20Skyrexio.indie5) |
 
 ## Overview
@@ -118,7 +118,7 @@ Yes, during the bar, the current bar's MFI changes as the bar develops (high, lo
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/market-facilitation-index-squat-bars-skyrexio-18).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/market-facilitation-index-squat-bars-skyrexio-18).
 
 ```python
 # indie:lang_version = 5

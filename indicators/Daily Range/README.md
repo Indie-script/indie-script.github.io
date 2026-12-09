@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/v/XwKEDE3y/ created by @AndreSolbach |
 | **License** | MPL-2.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/daily-range-48) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/daily-range-48) |
 | **Source file** | [Daily Range.indie5](Daily%20Range.indie5) |
 
 ## Overview
@@ -127,7 +127,7 @@ For instruments without a standard pip definition (e.g., stocks, indices), the s
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/daily-range-48).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/daily-range-48).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/v/XwKEDE3y/ created by @AndreSolbach

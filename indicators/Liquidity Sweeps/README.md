@@ -8,7 +8,7 @@ category: support-resistance
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator, port from Pine Script |
 | **Original** | Liquidity Sweeps [LuxAlgo] (Pine Script v5) |

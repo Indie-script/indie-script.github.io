@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
@@ -13,7 +13,7 @@
 | **Original license** | MPL-2.0 |
 | **Original source** | [Support Resistance Channels.pinescript6](Support%20Resistance%20Channels.pinescript6) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/support-resistance-channels-5) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/support-resistance-channels-5) |
 | **Source file** | [Support Resistance Channels.indie5](Support%20Resistance%20Channels.indie5) |
 
 ## Overview
@@ -390,7 +390,7 @@ This Indie script is a derivative work of **Support Resistance Channels by Lones
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/support-resistance-channels-5).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/support-resistance-channels-5).
 
 ```python
 # indie:lang_version = 5

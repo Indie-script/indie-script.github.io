@@ -5,14 +5,14 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original** | Original: ChrisMoody (2015), based on Jake Bernstein's algo, |
 | **Original (TradingView)** | [CM Stochastic POP Method 2 - Jake Bernstein](https://www.tradingview.com/script/grzVchLi-CM-Stochastic-POP-Method-2-Jake-Bernstein-V1/) by ChrisMoody |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/stochastic-pop-method-2-classic-pro-13) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/stochastic-pop-method-2-classic-pro-13) |
 | **Source file** | [Stochastic POP Method 2 Classic+Pro.indie5](Stochastic%20POP%20Method%202%20Classic+Pro.indie5) |
 
 ## Overview
@@ -253,7 +253,7 @@ This Indie script is a derivative work of **CM Stochastic POP Method 2 by ChrisM
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/stochastic-pop-method-2-classic-pro-13).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/stochastic-pop-method-2-classic-pro-13).
 
 ```python
 # indie:lang_version = 5

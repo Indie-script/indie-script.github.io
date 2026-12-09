@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/rsi-candles-rsi-chart-bar-55) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/rsi-candles-rsi-chart-bar-55) |
 | **Source file** | [RSI Candles (RSI Chart Bar).indie5](RSI%20Candles%20(RSI%20Chart%20Bar).indie5) |
 
 ## Overview
@@ -135,7 +135,7 @@ Yes, change `rsi_val = rsi[0]` to `rsi_val = rsi[1]` on line 15. This reads the 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/rsi-candles-rsi-chart-bar-55).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/rsi-candles-rsi-chart-bar-55).
 
 ```python
 # indie:lang_version = 5

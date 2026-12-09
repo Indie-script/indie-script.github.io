@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/adaptive-trend-overlay-enhanced-tma-19) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/adaptive-trend-overlay-enhanced-tma-19) |
 | **Source file** | [Adaptive Trend Overlay (Enhanced TMA).indie5](Adaptive%20Trend%20Overlay%20(Enhanced%20TMA).indie5) |
 
 ## Overview
@@ -269,7 +269,7 @@ For 3 Line Strike, strict mode requires progressively rising/falling bodies and 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/adaptive-trend-overlay-enhanced-tma-19).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/adaptive-trend-overlay-enhanced-tma-19).
 
 ```python
 # indie:lang_version = 5

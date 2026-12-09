@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Demos & templates |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/green-red-bar-count-usage-example-of-indie-var-t-93) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/green-red-bar-count-usage-example-of-indie-var-t-93) |
 | **Source file** | [Green-Red Bar Count - usage example of indie.VarT.indie5](Green-Red%20Bar%20Count%20-%20usage%20example%20of%20indie.VarT.indie5) |
 
 ## Overview
@@ -127,7 +127,7 @@ The code uses the current bar's close and open from the `Context` object. You ca
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/green-red-bar-count-usage-example-of-indie-var-t-93).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/green-red-bar-count-usage-example-of-indie-var-t-93).
 
 ```python
 # Copyright (c) 2024 @TakeProfit. All rights reserved.

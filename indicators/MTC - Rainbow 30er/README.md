@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @mustermann84 on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mtc-rainbow-30er-7) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mtc-rainbow-30er-7) |
 | **Source file** | [MTC - Rainbow 30er.indie5](MTC%20-%20Rainbow%2030er.indie5) |
 
 ## Overview
@@ -166,7 +166,7 @@ No, the SMAs are computed on the current bar's close and do not change after the
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mtc-rainbow-30er-7).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mtc-rainbow-30er-7).
 
 ```python
 # indie:lang_version = 5

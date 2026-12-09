@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
@@ -14,7 +14,7 @@
 | **Original license** | See the header of the Pine file |
 | **Original source** | [MavilimW (Fibonacci WMA Cascade).pinescript4](MavilimW%20(Fibonacci%20WMA%20Cascade).pinescript4) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mavilimw-fibonacci-wma-cascade-33) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mavilimw-fibonacci-wma-cascade-33) |
 | **Source file** | [MavilimW (Fibonacci WMA Cascade).indie5](MavilimW%20(Fibonacci%20WMA%20Cascade).indie5) |
 
 ## Overview
@@ -267,7 +267,7 @@ This Indie script is a derivative work of **MavilimW by KivancOzbilgic** on Trad
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mavilimw-fibonacci-wma-cascade-33).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mavilimw-fibonacci-wma-cascade-33).
 
 ```python
 # indie:lang_version = 5

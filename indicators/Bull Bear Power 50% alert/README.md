@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @reinner on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/bull-bear-power-50-alert-13) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/bull-bear-power-50-alert-13) |
 | **Source file** | [Bull Bear Power 50% alert.indie5](Bull%20Bear%20Power%2050%%20alert.indie5) |
 
 ## Overview
@@ -187,7 +187,7 @@ The indicator uses hysteresis: after an alert, it waits until BBP recovers above
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/bull-bear-power-50-alert-13).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/bull-bear-power-50-alert-13).
 
 ```python
 # indie:lang_version = 5

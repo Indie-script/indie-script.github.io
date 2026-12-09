@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator |
 | **Author** | @encryption on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/in-depth-volume-encryption-14) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/in-depth-volume-encryption-14) |
 | **Source file** | [In-Depth Volume (@encryption).indie5](In-Depth%20Volume%20(@encryption).indie5) |
 
 ## Overview
@@ -156,7 +156,7 @@ Yes. The indicator exposes four color parameters in its settings: two for buy vo
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/in-depth-volume-encryption-14).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/in-depth-volume-encryption-14).
 
 ```python
 # Copyright (c) 2026 @encryption. All rights reserved.

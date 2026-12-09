@@ -3,7 +3,7 @@
 This is a migration reference for Pine Script™ users who want to port indicators and strategies to TakeProfit's Indie™ language. Each section maps a Pine construct to its Indie counterpart, shows a short working example, and says plainly where Indie has no equivalent. It is written for **Indie v5.19** (language directive `# indie:lang_version = 5`).
 
 > [!NOTE]
-> Code samples were compiled and, where the sample does not need an external URL, run against the TakeProfit runtime. This is a community page, not official TakeProfit documentation; the official reference is at [takeprofit.com/docs/indie](https://takeprofit.com/docs/indie/Overview).
+> Code samples were compiled and, where the sample does not need an external URL, run against the TakeProfit runtime. This is a community page, not official TakeProfit documentation; the official reference is at [takeprofit.com/docs/indie](https://charting.com/docs/indie/Overview).
 
 ---
 
@@ -260,7 +260,7 @@ def Main(self):
     return float(bars_since[0])
 ```
 
-The platform also ships dozens of built-in indicators written in Indie; their source is in the [built-in indicators examples](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators).
+The platform also ships dozens of built-in indicators written in Indie; their source is in the [built-in indicators examples](https://charting.com/docs/indie/Code-examples/built-in-indicators).
 
 ---
 
@@ -622,7 +622,7 @@ class Main(MainContext):
         return self.close[0] * row.value
 ```
 
-Use `.get(0, default)` while history is warming up; `[0]` raises before the first row arrives. Indicators that use external data **cannot be published to the Marketplace**. Format rules, limits and the feed protocol are in the official [External data](https://takeprofit.com/docs/indie/External-data/External-data-overview) pages. The platform's own TPO and volume-footprint profiles are read through the same `request_series` mechanism.
+Use `.get(0, default)` while history is warming up; `[0]` raises before the first row arrives. Indicators that use external data **cannot be published to the Marketplace**. Format rules, limits and the feed protocol are in the official [External data](https://charting.com/docs/indie/External-data/External-data-overview) pages. The platform's own TPO and volume-footprint profiles are read through the same `request_series` mechanism.
 
 ---
 
@@ -706,7 +706,7 @@ class Main(MainStrategyContext):
 ```
 
 > [!WARNING]
-> Check the unit of every number you port. The commission fraction above is the usual silent error (`0.08` instead of `0.0008` is 8 % per trade). Also note that `take_profit` and `stop_loss` are position-level orders: one of each can be active, and they are cancelled when the position closes or reverses. Details are in the official [Strategies](https://takeprofit.com/docs/indie/Strategies/Strategies-overview) and [Orders](https://takeprofit.com/docs/indie/Strategies/Orders) pages. Nine ready-made strategies are listed in the [built-in strategies examples](https://takeprofit.com/docs/indie/Code-examples/built-in-strategies).
+> Check the unit of every number you port. The commission fraction above is the usual silent error (`0.08` instead of `0.0008` is 8 % per trade). Also note that `take_profit` and `stop_loss` are position-level orders: one of each can be active, and they are cancelled when the position closes or reverses. Details are in the official [Strategies](https://charting.com/docs/indie/Strategies/Strategies-overview) and [Orders](https://charting.com/docs/indie/Strategies/Orders) pages. Nine ready-made strategies are listed in the [built-in strategies examples](https://charting.com/docs/indie/Code-examples/built-in-strategies).
 
 ---
 
@@ -867,7 +867,7 @@ def Main(self):
     return plot.Background(color=color.BLUE(0.1) if in_hours else color.TRANSPARENT)
 ```
 
-For custom time windows there is the `indie.schedule` package (`Schedule`, `ScheduleRule`, `week_day`, `WORKDAYS`, `WEEKEND`, `ALL_DAYS`); see [Schedules and Trading Sessions](https://takeprofit.com/docs/indie/Schedules-and-Trading-Sessions).
+For custom time windows there is the `indie.schedule` package (`Schedule`, `ScheduleRule`, `week_day`, `WORKDAYS`, `WEEKEND`, `ALL_DAYS`); see [Schedules and Trading Sessions](https://charting.com/docs/indie/Schedules-and-Trading-Sessions).
 
 ---
 
@@ -970,4 +970,4 @@ All algorithms are used as `Name.new(...)` from `Main`, `calc`, an `@algorithm` 
 | `Wma` | `new(src, length)` | `SeriesF` |
 | `ZigZag` | `new(left_bars, right_bars, dev_threshold, allow_zig_zag_within_one_bar)` | four `bool` values: new high pivot, updated high pivot, new low pivot, updated low pivot. Pivots are reported `right_bars` bars late. |
 
-The complete, current API is in the official [library reference](https://takeprofit.com/docs/indie/Library-reference-overview), and the [changelog](https://takeprofit.com/docs/indie/Changelog) lists what changed between versions.
+The complete, current API is in the official [library reference](https://charting.com/docs/indie/Library-reference-overview), and the [changelog](https://charting.com/docs/indie/Changelog) lists what changed between versions.

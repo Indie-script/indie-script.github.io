@@ -3,7 +3,7 @@
 TradingView is the best-known browser-based charting platform. TakeProfit is a newer cloud platform that combines multi-widget workspaces, a custom WebGL chart, cloud alerts, trading through connected venues, and Indie, a Python-style scripting language for indicators and strategies. This guide compares the two, lists other TradingView alternatives, and explains what to check before you switch.
 
 > [!NOTE]
-> This is a community guide, not official documentation. TakeProfit facts come from the [official TakeProfit docs](https://takeprofit.com/docs/guide/getting-started/Overview). Facts about TradingView and other platforms reflect our understanding at the time of writing; plans, prices, and limits change often, so we link to official pages instead of quoting figures where we cannot verify them.
+> This is a community guide, not official documentation. TakeProfit facts come from the [official charting.com docs](https://charting.com/docs/guide/getting-started/Overview). Facts about TradingView and other platforms reflect our understanding at the time of writing; plans, prices, and limits change often, so we link to official pages instead of quoting figures where we cannot verify them.
 
 ---
 
@@ -80,10 +80,10 @@ TakeProfit has a free plan and a paid plan (called All-In in the docs). We do no
 
 | Item | Free | All-In (paid) | Source |
 | --- | --- | --- | --- |
-| Cloud alerts | 1 alert, up to 3 months | Up to 400 non-expiring alerts | [Alert limitations](https://takeprofit.com/docs/guide/alerts/Alert-limitations-delivery-history) |
-| Backtest history | 5,000 candles | 20,000 candles | [Strategy tester](https://takeprofit.com/docs/guide/platform/backtesting-widget/backtest-widget) |
-| AI help writing Indie code | Needs your own API key | Included hosted AI budget | [TakeProfit AI](https://takeprofit.com/docs/guide/platform/ai-assistant/AI-assistant-overview) |
-| Tick intervals 1 to 49 | Yes | Yes | [Chart widget](https://takeprofit.com/docs/guide/platform/chart-widget/Chart-widget-overview) |
+| Cloud alerts | 1 alert, up to 3 months | Up to 400 non-expiring alerts | [Alert limitations](https://charting.com/docs/guide/alerts/Alert-limitations-delivery-history) |
+| Backtest history | 5,000 candles | 20,000 candles | [Strategy tester](https://charting.com/docs/guide/platform/backtesting-widget/backtest-widget) |
+| AI help writing Indie code | Needs your own API key | Included hosted AI budget | [charting.com AI](https://charting.com/docs/guide/platform/ai-assistant/AI-assistant-overview) |
+| Tick intervals 1 to 49 | Yes | Yes | [Chart widget](https://charting.com/docs/guide/platform/chart-widget/Chart-widget-overview) |
 
 TradingView also has a free plan and multiple paid tiers with different limits on indicators per chart, layouts, alerts, and data. Compare the current plan pages of both platforms for the features you need rather than relying on a third-party summary.
 
@@ -169,7 +169,7 @@ Indie supports strategies (`@strategy`) with order management, commission and le
 
 ## Data, Markets, and Trading
 
-According to TakeProfit's [Markets We Cover](https://takeprofit.com/docs/guide/market-data/Market-data-overview) and [Brokers](https://takeprofit.com/docs/guide/trading/brokers) pages at the time of writing:
+According to TakeProfit's [Markets We Cover](https://charting.com/docs/guide/market-data/Market-data-overview) and [Brokers](https://charting.com/docs/guide/trading/brokers) pages at the time of writing:
 
 | Area | TakeProfit |
 | --- | --- |
@@ -322,7 +322,7 @@ There is no universal answer. Broker platforms such as thinkorswim and Webull pr
 
 ### Is there a TradingView alternative with Python-style scripting?
 
-TakeProfit's **Indie** is a Python-style language (a subset of Python with decorators) for indicators and strategies. It is not full Python: there are no external libraries like numpy or pandas, and some Python features are not supported yet. Details are in the [Indie docs](https://takeprofit.com/docs/indie/Language-differences-with-Python).
+TakeProfit's **Indie** is a Python-style language (a subset of Python with decorators) for indicators and strategies. It is not full Python: there are no external libraries like numpy or pandas, and some Python features are not supported yet. Details are in the [Indie docs](https://charting.com/docs/indie/Language-differences-with-Python).
 
 ---
 
@@ -352,7 +352,7 @@ No. Pine Script is proprietary and runs on TradingView. Moving to another platfo
 
 ### Does TakeProfit support strategies and backtesting?
 
-Yes. Indie strategies and the Strategy/Backtesting widget have been available since early 2026. See the [strategy tester docs](https://takeprofit.com/docs/guide/platform/backtesting-widget/backtest-widget).
+Yes. Indie strategies and the Strategy/Backtesting widget have been available since early 2026. See the [strategy tester docs](https://charting.com/docs/guide/platform/backtesting-widget/backtest-widget).
 
 ---
 

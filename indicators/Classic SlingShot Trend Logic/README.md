@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
 | **Original** | Original author: ChrisMoody (10-05-2014) Ported to Indie language |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/classic-slingshot-trend-logic-37) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/classic-slingshot-trend-logic-37) |
 | **Source file** | [Classic SlingShot Trend Logic.indie5](Classic%20SlingShot%20Trend%20Logic.indie5) |
 
 ## Overview
@@ -198,7 +198,7 @@ Yellow background indicates an aggressive pullback zone (price retracing toward 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/classic-slingshot-trend-logic-37).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/classic-slingshot-trend-logic-37).
 
 ```python
 # indie:lang_version = 5

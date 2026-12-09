@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/classic-ultimate-ma-mtf-cm-style-91) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/classic-ultimate-ma-mtf-cm-style-91) |
 | **Source file** | [Classic Ultimate MA MTF (CM Style).indie5](Classic%20Ultimate%20MA%20MTF%20(CM%20Style).indie5) |
 
 ## Overview
@@ -295,7 +295,7 @@ The T3 Factor (scaled by 0.1, so 7 becomes 0.7) controls the volume factor in th
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/classic-ultimate-ma-mtf-cm-style-91).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/classic-ultimate-ma-mtf-cm-style-91).
 
 ```python
 # indie:lang_version = 5

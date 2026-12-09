@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/script/IYL88A1N-Trendlines-with-Breaks-LuxAlgo/ created by @LuxAlgo |
 | **License** | CC BY-NC-SA 4.0, non-commercial (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/trendlines-with-breaks-27) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/trendlines-with-breaks-27) |
 | **Source file** | [Trendlines with Breaks.indie5](Trendlines%20with%20Breaks.indie5) |
 
 ## Overview
@@ -266,7 +266,7 @@ A breakout occurs when the close price crosses a level computed as the current t
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/trendlines-with-breaks-27).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/trendlines-with-breaks-27).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/script/IYL88A1N-Trendlines-with-Breaks-LuxAlgo/ created by @LuxAlgo

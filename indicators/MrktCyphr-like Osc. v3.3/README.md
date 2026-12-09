@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @slhunter444 on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mrktcyphr-like-osc-v3-3-63) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mrktcyphr-like-osc-v3-3-63) |
 | **Source file** | [MrktCyphr-like Osc. v3.3.indie5](MrktCyphr-like%20Osc.%20v3.3.indie5) |
 
 ## Overview
@@ -200,7 +200,7 @@ Inspired by the idea of Market Cipher B. Not affiliated with or endorsed by the 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mrktcyphr-like-osc-v3-3-63).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mrktcyphr-like-osc-v3-3-63).
 
 ```python
 # Copyright (c) 2025 @slhunter444. All rights reserved.

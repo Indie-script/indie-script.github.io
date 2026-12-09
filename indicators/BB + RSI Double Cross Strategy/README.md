@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original** | Based on ChartArt's strategy concept (v1.1) |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/bb-rsi-double-cross-strategy-8) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/bb-rsi-double-cross-strategy-8) |
 | **Source file** | [BB + RSI Double Cross Strategy.indie5](BB%20+%20RSI%20Double%20Cross%20Strategy.indie5) |
 
 ## Overview
@@ -241,7 +241,7 @@ Lowering `rsi_length` makes RSI more responsive; raising `bb_length` or `bb_mult
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/bb-rsi-double-cross-strategy-8).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/bb-rsi-double-cross-strategy-8).
 
 ```python
 # indie:lang_version = 5

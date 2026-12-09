@@ -1,5 +1,5 @@
 //@version=5
-//created by @insurgent https://takeprofit.com/@insurgent
+//created by @insurgent https://charting.com/@insurgent
 indicator("Pivot Points", overlay=true)
 
 pivot = (high[1] + low[1] + close[1]) / 3

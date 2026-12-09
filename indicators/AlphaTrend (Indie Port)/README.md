@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original** | Ported from TradingView Pine Script by KivancOzbilgic (MPL 2.0) |
 | **License** | MPL-2.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/alphatrend-indie-port-22) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/alphatrend-indie-port-22) |
 | **Source file** | [AlphaTrend (Indie Port).indie5](AlphaTrend%20(Indie%20Port).indie5) |
 
 ## Overview
@@ -194,7 +194,7 @@ Signals only appear when the AlphaTrend line crosses its two-bar-old value and t
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/alphatrend-indie-port-22).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/alphatrend-indie-port-22).
 
 ```python
 # indie:lang_version = 5

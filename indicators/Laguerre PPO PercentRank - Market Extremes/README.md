@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/laguerre-ppo-percentrank-market-extremes-73) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/laguerre-ppo-percentrank-market-extremes-73) |
 | **Source file** | [Laguerre PPO PercentRank - Market Extremes.indie5](Laguerre%20PPO%20PercentRank%20-%20Market%20Extremes.indie5) |
 
 ## Overview
@@ -201,7 +201,7 @@ Inspired by the idea of Chris Moody's Laguerre PPO PercentRank. Not affiliated w
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/laguerre-ppo-percentrank-market-extremes-73).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/laguerre-ppo-percentrank-market-extremes-73).
 
 ```python
 # indie:lang_version = 5

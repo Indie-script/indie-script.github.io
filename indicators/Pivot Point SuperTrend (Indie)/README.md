@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
@@ -14,7 +14,7 @@
 | **Original license** | MPL-2.0 |
 | **Original source** | [Pivot Point SuperTrend (Indie).pinescript4](Pivot%20Point%20SuperTrend%20(Indie).pinescript4) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/pivot-point-supertrend-indie-77) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/pivot-point-supertrend-indie-77) |
 | **Source file** | [Pivot Point SuperTrend (Indie).indie5](Pivot%20Point%20SuperTrend%20(Indie).indie5) |
 
 ## Overview
@@ -381,7 +381,7 @@ This Indie script is a derivative work of **Pivot Point Supertrend by LonesomeTh
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/pivot-point-supertrend-indie-77).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/pivot-point-supertrend-indie-77).
 
 ```python
 # indie:lang_version = 5

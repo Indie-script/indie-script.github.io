@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @pavelmedd on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/ultra-trend-alerts-93) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/ultra-trend-alerts-93) |
 | **Source file** | [Ultra Trend Alerts.indie5](Ultra%20Trend%20Alerts.indie5) |
 
 ## Overview
@@ -163,7 +163,7 @@ The trailing stop initializes to 0 and the position state starts neutral. It tak
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/ultra-trend-alerts-93).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/ultra-trend-alerts-93).
 
 ```python
 # indie:lang_version = 5

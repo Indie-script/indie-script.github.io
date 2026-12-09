@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @traderx on TakeProfit |
@@ -13,7 +13,7 @@
 | **Original license** | See the header of the Pine file |
 | **Original source** | [QQE MOD Indicator (Mihkel00 Concept, Port).pinescript6](QQE%20MOD%20Indicator%20(Mihkel00%20Concept,%20Port).pinescript6) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/qqe-mod-indicator-mihkel00-concept-port-12) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/qqe-mod-indicator-mihkel00-concept-port-12) |
 | **Source file** | [QQE MOD Indicator (Mihkel00 Concept, Port).indie5](QQE%20MOD%20Indicator%20(Mihkel00%20Concept,%20Port).indie5) |
 
 ## Overview
@@ -404,7 +404,7 @@ This Indie script is a derivative work of **QQE MOD by Mihkel00** on TradingView
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/qqe-mod-indicator-mihkel00-concept-port-12).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/qqe-mod-indicator-mihkel00-concept-port-12).
 
 ```python
 # indie:lang_version = 5

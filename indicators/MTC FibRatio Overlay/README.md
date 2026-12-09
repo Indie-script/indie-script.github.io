@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Candlestick patterns |
 | **Type** | Indicator |
 | **Author** | @mustermann84 on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mtc-fibratio-overlay-19) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mtc-fibratio-overlay-19) |
 | **Source file** | [MTC FibRatio Overlay.indie5](MTC%20FibRatio%20Overlay.indie5) |
 
 ## Overview
@@ -197,7 +197,7 @@ Labels are redrawn on each bar because Main runs repeatedly, but since the text 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mtc-fibratio-overlay-19).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mtc-fibratio-overlay-19).
 
 ```python
 # indie:lang_version = 5

@@ -8,7 +8,7 @@ category: volume
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator, port from Pine Script |
 | **Original** | Volume Orderbook (Zeiierman) (Pine Script v6) |

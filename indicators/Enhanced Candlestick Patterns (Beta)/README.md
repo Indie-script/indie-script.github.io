@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Candlestick patterns |
 | **Type** | Indicator |
 | **Author** | @pablo on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/enhanced-candlestick-patterns-beta-64) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/enhanced-candlestick-patterns-beta-64) |
 | **Source file** | [Enhanced Candlestick Patterns (Beta).indie5](Enhanced%20Candlestick%20Patterns%20(Beta).indie5) |
 
 ## Overview
@@ -248,7 +248,7 @@ The indicator requires trend alignment (bullish patterns only in downtrend, bear
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/enhanced-candlestick-patterns-beta-64).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/enhanced-candlestick-patterns-beta-64).
 
 ```python
 # indie:lang_version = 5

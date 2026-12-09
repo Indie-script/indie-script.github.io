@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **Original (TradingView)** | [Colored Volume Bars [LazyBear]](https://www.tradingview.com/scripts/lazybear/) by LazyBear (author's script list; the original page was not located) |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/colored-volume-bars-1) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/colored-volume-bars-1) |
 | **Source file** | [Colored Volume Bars.indie5](Colored%20Volume%20Bars.indie5) |
 
 ## Overview
@@ -149,7 +149,7 @@ Inspired by the idea of LazyBear's Colored Volume Bars. Not affiliated with or e
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/colored-volume-bars-1).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/colored-volume-bars-1).
 
 ```python
 # indie:lang_version = 5

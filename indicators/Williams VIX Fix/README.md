@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/v/og7JPrRA/ The author of the original indicator is @ChrisMoody |
 | **License** | MPL-2.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/williams-vix-fix-25) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/williams-vix-fix-25) |
 | **Source file** | [Williams VIX Fix.indie5](Williams%20VIX%20Fix.indie5) |
 
 ## Overview
@@ -170,7 +170,7 @@ Yes, the original description notes it works well on intraday charts. The lookba
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/williams-vix-fix-25).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/williams-vix-fix-25).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/v/og7JPrRA/ 

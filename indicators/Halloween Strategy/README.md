@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Candlestick patterns |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/halloween-strategy-74) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/halloween-strategy-74) |
 | **Source file** | [Halloween Strategy.indie5](Halloween%20Strategy.indie5) |
 
 ## Overview
@@ -295,7 +295,7 @@ Starting from initial_equity (default 100%), each closed trade multiplies the eq
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/halloween-strategy-74).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/halloween-strategy-74).
 
 ```python
 # indie:lang_version = 5

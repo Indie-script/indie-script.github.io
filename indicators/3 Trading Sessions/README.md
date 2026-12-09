@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Other |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from TradingView built-in https://www.tradingview.com/support/solutions/43000729030-trading-sessions/ |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/3-trading-sessions-25) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/3-trading-sessions-25) |
 | **Source file** | [3 Trading Sessions.indie5](3%20Trading%20Sessions.indie5) |
 
 ## Overview
@@ -202,7 +202,7 @@ The colors are hardcoded in `Main.__init__` (color.BLUE, color.YELLOW, color.GRE
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/3-trading-sessions-25).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/3-trading-sessions-25).
 
 ```python
 # Ported to Indie from TradingView built-in https://www.tradingview.com/support/solutions/43000729030-trading-sessions/

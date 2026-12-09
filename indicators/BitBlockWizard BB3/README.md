@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @bitblocklabs on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/bitblockwizard-bb3-45) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/bitblockwizard-bb3-45) |
 | **Source file** | [BitBlockWizard BB3.indie5](BitBlockWizard%20BB3.indie5) |
 
 ## Overview
@@ -150,7 +150,7 @@ No, the current implementation uses the same length parameter for all three Bb.n
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/bitblockwizard-bb3-45).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/bitblockwizard-bb3-45).
 
 ```python
 # indie:lang_version = 5

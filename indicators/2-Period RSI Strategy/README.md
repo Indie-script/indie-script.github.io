@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/script/xOm7jSPf-CM-RSI-2-Strategy-Lower-Indicator/ created by @ChrisMoody Based on Larry Connors RSI-2 Strategy - Lower RSI |
 | **License** | MPL-2.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/2-period-rsi-strategy-51) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/2-period-rsi-strategy-51) |
 | **Source file** | [2-Period RSI Strategy.indie5](2-Period%20RSI%20Strategy.indie5) |
 
 ## Overview
@@ -149,7 +149,7 @@ Lime indicates a potential long entry: price above the 200 SMA, below the 5 SMA,
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/2-period-rsi-strategy-51).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/2-period-rsi-strategy-51).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/script/xOm7jSPf-CM-RSI-2-Strategy-Lower-Indicator/ created by @ChrisMoody

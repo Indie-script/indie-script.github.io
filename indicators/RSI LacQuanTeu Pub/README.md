@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @tam_mt on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/rsi-lacquanteu-pub-43) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/rsi-lacquanteu-pub-43) |
 | **Source file** | [RSI LacQuanTeu Pub.indie5](RSI%20LacQuanTeu%20Pub.indie5) |
 
 ## Overview
@@ -128,7 +128,7 @@ The fill changes colour based on whether RSI is above (red) or below (blue) its 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/rsi-lacquanteu-pub-43).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/rsi-lacquanteu-pub-43).
 
 ```python
 # Copyright (c) 2025 @tam_mt. All rights reserved.

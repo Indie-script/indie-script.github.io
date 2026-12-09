@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @pavelmedd on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/universal-forecast-funnel-uff-55) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/universal-forecast-funnel-uff-55) |
 | **Source file** | [Universal Forecast Funnel UFF.indie5](Universal%20Forecast%20Funnel%20UFF.indie5) |
 
 ## Overview
@@ -325,7 +325,7 @@ Yes. Set Show Warnings to false to hide the warnings, and set Show MAE to false 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/universal-forecast-funnel-uff-55).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/universal-forecast-funnel-uff-55).
 
 ```python
 # Copyright (c) 2025 @pavelmedd. All rights reserved.

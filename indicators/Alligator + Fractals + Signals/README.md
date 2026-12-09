@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @julia_tiulikhova on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/alligator-fractals-signals-82) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/alligator-fractals-signals-82) |
 | **Source file** | [Alligator + Fractals + Signals.indie5](Alligator%20+%20Fractals%20+%20Signals.indie5) |
 
 ## Overview
@@ -219,7 +219,7 @@ Not directly through the parameters. You would need to modify line 37 in the sou
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/alligator-fractals-signals-82).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/alligator-fractals-signals-82).
 
 ```python
 # indie:lang_version = 5

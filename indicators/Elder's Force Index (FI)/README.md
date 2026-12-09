@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/elder-s-force-index-fi-79) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/elder-s-force-index-fi-79) |
 | **Source file** | [Elder's Force Index (FI).indie5](Elder's%20Force%20Index%20(FI).indie5) |
 
 ## Overview
@@ -138,7 +138,7 @@ Yes, the indicator works on any timeframe. The volume and price change are taken
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/elder-s-force-index-fi-79).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/elder-s-force-index-fi-79).
 
 ```python
 # indie:lang_version = 5

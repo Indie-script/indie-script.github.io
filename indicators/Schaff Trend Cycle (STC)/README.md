@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @juan on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/schaff-trend-cycle-stc-95) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/schaff-trend-cycle-stc-95) |
 | **Source file** | [Schaff Trend Cycle (STC).indie5](Schaff%20Trend%20Cycle%20(STC).indie5) |
 
 ## Overview
@@ -155,7 +155,7 @@ Yes, the upperband and lowerband parameters (default 75 and 25) can be adjusted 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/schaff-trend-cycle-stc-95).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/schaff-trend-cycle-stc-95).
 
 ```python
 # Copyright (c) 2025 @juan. All rights reserved.

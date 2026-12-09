@@ -8,7 +8,7 @@ category: oscillators
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator, port from Pine Script |
 | **Original** | Stochastic Optimized Trend Tracker by KivancOzbilgic (Pine Script v4) |

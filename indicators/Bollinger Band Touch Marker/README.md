@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @mustermann84 on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/bollinger-band-touch-marker-6) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/bollinger-band-touch-marker-6) |
 | **Source file** | [Bollinger Band Touch Marker.indie5](Bollinger%20Band%20Touch%20Marker.indie5) |
 
 ## Overview
@@ -158,7 +158,7 @@ Yes, the `src` parameter allows you to select any available source (e.g., open, 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/bollinger-band-touch-marker-6).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/bollinger-band-touch-marker-6).
 
 ```python
 # indie:lang_version = 5

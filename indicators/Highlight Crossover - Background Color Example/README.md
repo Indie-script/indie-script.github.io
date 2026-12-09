@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Demos & templates |
 | **Type** | Example |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/highlight-crossover-background-color-example-76) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/highlight-crossover-background-color-example-76) |
 | **Source file** | [Highlight Crossover - Background Color Example.indie5](Highlight%20Crossover%20-%20Background%20Color%20Example.indie5) |
 
 ## Overview
@@ -122,7 +122,7 @@ No, the code only calls `cross_over`, so it triggers when the fast SMA crosses a
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/highlight-crossover-background-color-example-76).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/highlight-crossover-background-color-example-76).
 
 ```python
 # indie:lang_version = 5

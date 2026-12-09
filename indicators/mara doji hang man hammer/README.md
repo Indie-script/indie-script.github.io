@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Candlestick patterns |
 | **Type** | Indicator |
 | **Author** | @mustermann84 on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mara-doji-hang-man-hammer-52) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mara-doji-hang-man-hammer-52) |
 | **Source file** | [mara doji hang man hammer.indie5](mara%20doji%20hang%20man%20hammer.indie5) |
 
 ## Overview
@@ -187,7 +187,7 @@ No. It only uses the current bar's OHLC prices (`self.open[0]`, etc.). No lookah
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mara-doji-hang-man-hammer-52).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mara-doji-hang-man-hammer-52).
 
 ```python
 # indie:lang_version = 5

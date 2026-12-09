@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/script/d3IaFa7c-Trend-Impulse-Channels-Zeiierman/ created by @Zeiierman |
 | **License** | CC BY-NC-SA 4.0, non-commercial (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/trend-impulse-channels-62) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/trend-impulse-channels-62) |
 | **Source file** | [Trend Impulse Channels.indie5](Trend%20Impulse%20Channels.indie5) |
 
 ## Overview
@@ -201,7 +201,7 @@ Look for lime markers (lower retest) in an uptrend as potential pullback entries
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/trend-impulse-channels-62).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/trend-impulse-channels-62).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/script/d3IaFa7c-Trend-Impulse-Channels-Zeiierman/ created by @Zeiierman

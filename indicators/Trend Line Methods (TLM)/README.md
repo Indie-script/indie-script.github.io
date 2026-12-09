@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/trend-line-methods-tlm-indie-version-61) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/trend-line-methods-tlm-indie-version-61) |
 | **Source file** | [Trend Line Methods (TLM).indie5](Trend%20Line%20Methods%20(TLM).indie5) |
 
 ## Overview
@@ -300,7 +300,7 @@ The code does not use sec_context or calc_on, so it operates only on the chartâ€
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/trend-line-methods-tlm-indie-version-61).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/trend-line-methods-tlm-indie-version-61).
 
 ```python
 # indie:lang_version = 5

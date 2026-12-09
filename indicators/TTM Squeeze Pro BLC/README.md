@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @belegendarycapital on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/ttm-squeeze-pro-blc-90) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/ttm-squeeze-pro-blc-90) |
 | **Source file** | [TTM Squeeze Pro BLC.indie5](TTM%20Squeeze%20Pro%20BLC.indie5) |
 
 ## Overview
@@ -215,7 +215,7 @@ The levels (High, Mid, Low, No) indicate how much the Bollinger Bands have contr
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/ttm-squeeze-pro-blc-90).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/ttm-squeeze-pro-blc-90).
 
 ```python
 # indie:lang_version = 5

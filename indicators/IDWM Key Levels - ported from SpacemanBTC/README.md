@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @vit_rada on TakeProfit |
@@ -13,7 +13,7 @@
 | **Original license** | See the header of the Pine file |
 | **Original source** | [IDWM Key Levels - ported from SpacemanBTC.pinescript5](IDWM%20Key%20Levels%20-%20ported%20from%20SpacemanBTC.pinescript5) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/idwm-key-levels-ported-from-spacemanbtc-44) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/idwm-key-levels-ported-from-spacemanbtc-44) |
 | **Source file** | [IDWM Key Levels - ported from SpacemanBTC.indie5](IDWM%20Key%20Levels%20-%20ported%20from%20SpacemanBTC.indie5) |
 
 ## Overview
@@ -386,7 +386,7 @@ This Indie script is a derivative work of **Key Levels SpacemanBTC IDWM by space
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/idwm-key-levels-ported-from-spacemanbtc-44).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/idwm-key-levels-ported-from-spacemanbtc-44).
 
 ```python
 # indie:lang_version = 5

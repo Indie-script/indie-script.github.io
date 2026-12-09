@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Support & resistance |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/pivot-points-high-low-simplified-46) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/pivot-points-high-low-simplified-46) |
 | **Source file** | [Pivot Points High-Low (Simplified).indie5](Pivot%20Points%20High-Low%20(Simplified).indie5) |
 
 ## Overview
@@ -199,7 +199,7 @@ This is a charting indicator that only draws labels; it does not generate trade 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/pivot-points-high-low-simplified-46).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/pivot-points-high-low-simplified-46).
 
 ```python
 # Copyright (c) 2025 @TakeProfit. All rights reserved.

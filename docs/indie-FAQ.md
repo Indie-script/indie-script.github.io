@@ -3,7 +3,7 @@
 Short answers and working code for the questions Indie developers ask most: plotting and fills, colors and inputs, series and state, other instruments and timeframes, strategies, drawings, external data and alerts. Every code sample is complete, starts with `# indie:lang_version = 5`, and was compiled with the TakeProfit MCP validator (most also ran on market data; the exceptions are marked in the text).
 
 > [!NOTE]
-> This is an unofficial community FAQ. The official documentation lives at [takeprofit.com/docs/indie](https://takeprofit.com/docs/indie/What-is-Indie).
+> This is an unofficial community FAQ. The official documentation lives at [takeprofit.com/docs/indie](https://charting.com/docs/indie/What-is-Indie).
 
 ---
 
@@ -30,7 +30,7 @@ def Main(self):
 ```
 
 > [!NOTE]
-> The return tuple must have one value per `@plot.*` decorator, in decorator order. Here that is two lines and one fill. Levels and bands (`@level`, `@band`) are the exception: they are static and return nothing. See [Fills, levels and bands](https://takeprofit.com/docs/indie/Plotting-and-drawing/Fills-levels-and-bands).
+> The return tuple must have one value per `@plot.*` decorator, in decorator order. Here that is two lines and one fill. Levels and bands (`@level`, `@band`) are the exception: they are static and return nothing. See [Fills, levels and bands](https://charting.com/docs/indie/Plotting-and-drawing/Fills-levels-and-bands).
 
 ### How do I change a fill's color or opacity on each bar?
 
@@ -196,7 +196,7 @@ def Main(self):
     return plot.Candles(ha_open[0], ha_high, ha_low, ha_close[0])
 ```
 
-Set `overlay_main_pane=False` to draw the candles in their own pane instead of on top of the chart. A returned `plot.Candles` can also override body, wick and border colors for a single bar. See [Candles](https://takeprofit.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc#candles).
+Set `overlay_main_pane=False` to draw the candles in their own pane instead of on top of the chart. A returned `plot.Candles` can also override body, wick and border colors for a single bar. See [Candles](https://charting.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc#candles).
 
 ---
 
@@ -320,7 +320,7 @@ class Main(MainContext):
         return divide(self.close[0], self._btc[0], nan)
 ```
 
-For another timeframe of the same symbol, pass only `time_frame` (use `@param.time_frame` to make it an input). Instruments and external sources share one limit per indicator; identical requests count once. See [Request additional instruments](https://takeprofit.com/docs/indie/Request-additional-instruments).
+For another timeframe of the same symbol, pass only `time_frame` (use `@param.time_frame` to make it an input). Instruments and external sources share one limit per indicator; identical requests count once. See [Request additional instruments](https://charting.com/docs/indie/Request-additional-instruments).
 
 ### Can I calculate on a lower timeframe than the chart?
 
@@ -348,7 +348,7 @@ class Main(MainContext):
 ```
 
 > [!NOTE]
-> The library reference for `Context.calc_on` still says only higher or equal timeframes are allowed. The [changelog](https://takeprofit.com/docs/indie/Changelog) (v5.14) and [What you can build](https://takeprofit.com/docs/indie/What-you-can-build) say lower ones are supported, and the sample above compiled and ran. The docs do not spell out which lower-timeframe value appears on a given chart bar, so test that on your chart before relying on it for signals.
+> The library reference for `Context.calc_on` still says only higher or equal timeframes are allowed. The [changelog](https://charting.com/docs/indie/Changelog) (v5.14) and [What you can build](https://charting.com/docs/indie/What-you-can-build) say lower ones are supported, and the sample above compiled and ran. The docs do not spell out which lower-timeframe value appears on a given chart bar, so test that on your chart before relying on it for signals.
 
 ---
 
@@ -389,7 +389,7 @@ def Main(self, fast_len, slow_len, cash_pct):
 ```
 
 > [!NOTE]
-> Orders are not instant: a placed, amended or canceled order takes effect on the next tick, so do not read `FILLED` right after `submit()`. A strategy trades only the instrument it runs on. See [Orders](https://takeprofit.com/docs/indie/Strategies/Orders) and [Strategy mechanics](https://takeprofit.com/docs/indie/Strategies/Strategy-mechanics).
+> Orders are not instant: a placed, amended or canceled order takes effect on the next tick, so do not read `FILLED` right after `submit()`. A strategy trades only the instrument it runs on. See [Orders](https://charting.com/docs/indie/Strategies/Orders) and [Strategy mechanics](https://charting.com/docs/indie/Strategies/Strategy-mechanics).
 
 ### How do I close an open position?
 
@@ -482,7 +482,7 @@ def Main(self):
 ```
 
 > [!NOTE]
-> A strategy's `Main` runs on every price update, not only at bar close. A rule such as "close crossed above a level" can therefore fire several times inside one bar. Using the `ON_BAR_CLOSE` filter above is the shortest fix. `commission` and `market_order_price` only model the backtest; on a live exchange the real fees and fills apply. A backtest is an approximation of live results, not a guarantee. See [Strategy params](https://takeprofit.com/docs/indie/Strategies/Strategy-params).
+> A strategy's `Main` runs on every price update, not only at bar close. A rule such as "close crossed above a level" can therefore fire several times inside one bar. Using the `ON_BAR_CLOSE` filter above is the shortest fix. `commission` and `market_order_price` only model the backtest; on a live exchange the real fees and fills apply. A backtest is an approximation of live results, not a guarantee. See [Strategy params](https://charting.com/docs/indie/Strategies/Strategy-params).
 
 ---
 
@@ -517,7 +517,7 @@ class Main(MainContext):
 ```
 
 > [!NOTE]
-> There is no header row type: make the first row a normal row with colored cells. `add_row([...])` uses the table's default style; `append(TableRow([...]))` lets each cell carry its own text and background color. Cells cannot be merged, and a table can have at most 50 rows and 20 columns. Remove one with `self.chart.erase(self._table)`. See [Drawings](https://takeprofit.com/docs/indie/Plotting-and-drawing/Drawings-lines-labels#table).
+> There is no header row type: make the first row a normal row with colored cells. `add_row([...])` uses the table's default style; `append(TableRow([...]))` lets each cell carry its own text and background color. Cells cannot be merged, and a table can have at most 50 rows and 20 columns. Remove one with `self.chart.erase(self._table)`. See [Drawings](https://charting.com/docs/indie/Plotting-and-drawing/Drawings-lines-labels#table).
 
 ### How do I draw a rectangle (box) around a zone?
 
@@ -606,7 +606,7 @@ class Main(MainContext):
 ```
 
 > [!WARNING]
-> Both samples were compile-checked only; `example.com` is a placeholder, so replace the URL with your own file. The file is fetched once and frozen (a cached copy may be served for up to about 10 minutes), so re-add the indicator to pick up changes. The URL must be public HTTPS, with no authentication headers. Timestamps must be strictly increasing. On bars before the first row, `series[0]` on typed rows raises an error: use `.get(0, default_row)` as above. Indicators that use external data cannot be published to the Marketplace. Details: [External data](https://takeprofit.com/docs/indie/External-data/External-data-overview) and [CSV format and limits](https://takeprofit.com/docs/indie/External-data/CSV-format-and-limits).
+> Both samples were compile-checked only; `example.com` is a placeholder, so replace the URL with your own file. The file is fetched once and frozen (a cached copy may be served for up to about 10 minutes), so re-add the indicator to pick up changes. The URL must be public HTTPS, with no authentication headers. Timestamps must be strictly increasing. On bars before the first row, `series[0]` on typed rows raises an error: use `.get(0, default_row)` as above. Indicators that use external data cannot be published to the Marketplace. Details: [External data](https://charting.com/docs/indie/External-data/External-data-overview) and [CSV format and limits](https://charting.com/docs/indie/External-data/CSV-format-and-limits).
 
 ### Can I stream live data into an indicator?
 
@@ -645,7 +645,7 @@ class Main(MainContext):
 ```
 
 > [!WARNING]
-> Compile-checked only; the feed URL is a placeholder. A feed has no `time_frame` and no candle mode, and the server must be publicly reachable with no authentication (a signed token in the URL query string is passed through). History warm-up is best effort, and records published while the connection between the platform and your server is down are lost. See [Live data from a feed](https://takeprofit.com/docs/indie/External-data/Live-data-from-a-feed).
+> Compile-checked only; the feed URL is a placeholder. A feed has no `time_frame` and no candle mode, and the server must be publicly reachable with no authentication (a signed token in the URL query string is passed through). History warm-up is best effort, and records published while the connection between the platform and your server is down are lost. See [Live data from a feed](https://charting.com/docs/indie/External-data/Live-data-from-a-feed).
 
 ### How do I set an alert from my indicator?
 
@@ -678,7 +678,7 @@ def Main(self, fast_len, slow_len):
     return plot.Columns(signal, color=signal_color)
 ```
 
-Then add the indicator to a chart, open **Alerts → New Alert**, set **Source** to the indicator, pick a criterion such as **Greater Than** (target `0.5` for buys) or **Lower Than** (target `-0.5` for sells), and save. An alert message can reference any plot of the indicator, not only the one in the condition. See [Alerts overview](https://takeprofit.com/docs/guide/alerts/Alerts-overview) and [alert trigger criteria](https://takeprofit.com/docs/guide/alerts/Alert-trigger-criteria).
+Then add the indicator to a chart, open **Alerts → New Alert**, set **Source** to the indicator, pick a criterion such as **Greater Than** (target `0.5` for buys) or **Lower Than** (target `-0.5` for sells), and save. An alert message can reference any plot of the indicator, not only the one in the condition. See [Alerts overview](https://charting.com/docs/guide/alerts/Alerts-overview) and [alert trigger criteria](https://charting.com/docs/guide/alerts/Alert-trigger-criteria).
 
 ---
 
@@ -712,4 +712,4 @@ A few more rules that cause first-try failures:
 - `calc_on` and `request_series` belong in `__init__`.
 - Importing `numpy`, `pandas` or other third-party libraries is not possible; Indie runs in a sandbox with its own small standard library.
 
-The full list of differences from Python is on [Indie vs. Python](https://takeprofit.com/docs/indie/Language-differences-with-Python). If you are coming from Pine Script, start with the [Pine Script to Indie cheat sheet](/docs/).
+The full list of differences from Python is on [Indie vs. Python](https://charting.com/docs/indie/Language-differences-with-Python). If you are coming from Pine Script, start with the [Pine Script to Indie cheat sheet](/docs/).

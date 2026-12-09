@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/classic-nvi-pvi-fosback-48) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/classic-nvi-pvi-fosback-48) |
 | **Source file** | [Classic NVI-PVI Fosback.indie5](Classic%20NVI-PVI%20Fosback.indie5) |
 
 ## Overview
@@ -159,7 +159,7 @@ Yes, the `start_val` parameter sets the initial index value (default 100). The `
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/classic-nvi-pvi-fosback-48).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/classic-nvi-pvi-fosback-48).
 
 ```python
 # indie:lang_version = 5

@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original (TradingView)** | [VDUB_BINARY_PRO_3_V2 FINAL + Strategy](https://www.tradingview.com/script/Qeq1OFuM-VDUB-BINARY-PRO-3-V2-FINAL-Strategy/) by vdubus |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/vd-binary-pro-3-port-25) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/vd-binary-pro-3-port-25) |
 | **Source file** | [VD binary pro 3 (port).indie5](VD%20binary%20pro%203%20(port).indie5) |
 
 ## Overview
@@ -270,7 +270,7 @@ This Indie script is a derivative work of **VDUB_BINARY_PRO_3_V2 by vdubus** on 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/vd-binary-pro-3-port-25).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/vd-binary-pro-3-port-25).
 
 ```python
 # indie:lang_version = 5

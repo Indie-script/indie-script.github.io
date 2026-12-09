@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Demos & templates |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/sma-ema-crossover-usage-example-of-indie-var-t-90) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/sma-ema-crossover-usage-example-of-indie-var-t-90) |
 | **Source file** | [Sma-Ema Crossover - usage example of indie.VarT.indie5](Sma-Ema%20Crossover%20-%20usage%20example%20of%20indie.VarT.indie5) |
 
 ## Overview
@@ -142,7 +142,7 @@ Because `my_var` is only updated inside the crossover `if`. On every other bar, 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/sma-ema-crossover-usage-example-of-indie-var-t-90).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/sma-ema-crossover-usage-example-of-indie-var-t-90).
 
 ```python
 # Copyright (c) 2024 @TakeProfit. All rights reserved.

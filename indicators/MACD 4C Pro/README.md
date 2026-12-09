@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/macd-4c-pro-55) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/macd-4c-pro-55) |
 | **Source file** | [MACD 4C Pro.indie5](MACD%204C%20Pro.indie5) |
 
 ## Overview
@@ -187,7 +187,7 @@ The zero cross markers are independent of the histogram; they draw 'U' and 'D' l
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/macd-4c-pro-55).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/macd-4c-pro-55).
 
 ```python
 # indie:lang_version = 5

@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @everbane on TakeProfit |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/bitcoin-sine-wave-power-law-model-53) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/bitcoin-sine-wave-power-law-model-53) |
 | **Source file** | [Bitcoin Sine Wave Power Law Model.indie5](Bitcoin%20Sine%20Wave%20Power%20Law%20Model.indie5) |
 
 ## Overview
@@ -293,7 +293,7 @@ This Indie script is a derivative work of **Bitcoin Rainbow Wave by leoum** on T
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/bitcoin-sine-wave-power-law-model-53).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/bitcoin-sine-wave-power-law-model-53).
 
 ```python
 # indie:lang_version = 5

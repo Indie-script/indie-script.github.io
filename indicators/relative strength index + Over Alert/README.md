@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @reinner on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/relative-strength-index-over-alert-75) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/relative-strength-index-over-alert-75) |
 | **Source file** | [relative strength index + Over Alert.indie5](relative%20strength%20index%20+%20Over%20Alert.indie5) |
 
 ## Overview
@@ -175,7 +175,7 @@ The overbought alert triggers on the bar where the RSI crosses above 70; the ove
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/relative-strength-index-over-alert-75).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/relative-strength-index-over-alert-75).
 
 ```python
 # indie:lang_version = 5

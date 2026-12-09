@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volatility |
 | **Type** | Indicator |
 | **Author** | @mustermann84 on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/mtc-double-hust-channel-59) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/mtc-double-hust-channel-59) |
 | **Source file** | [MTC Double Hust Channel.indie5](MTC%20Double%20Hust%20Channel.indie5) |
 
 ## Overview
@@ -143,7 +143,7 @@ Yes, the indicator works on any chart timeframe. The EMA and ATR calculations au
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/mtc-double-hust-channel-59).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/mtc-double-hust-channel-59).
 
 ```python
 # indie:lang_version = 5

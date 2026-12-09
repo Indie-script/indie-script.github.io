@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
@@ -13,7 +13,7 @@
 | **Original license** | See the header of the Pine file |
 | **Original source** | [ATR Super Trend Multi-Source.pinescript4](ATR%20Super%20Trend%20Multi-Source.pinescript4) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/atr-super-trend-multi-source-57) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/atr-super-trend-multi-source-57) |
 | **Source file** | [ATR Super Trend Multi-Source.indie5](ATR%20Super%20Trend%20Multi-Source.indie5) |
 
 ## Overview
@@ -460,7 +460,7 @@ This Indie script is a derivative work of **SuperTrend by KivancOzbilgic** on Tr
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/atr-super-trend-multi-source-57).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/atr-super-trend-multi-source-57).
 
 ```python
 # indie:lang_version = 5

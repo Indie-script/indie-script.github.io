@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @jose_rodrigues on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/klinger-oscillator-for-crypto-enhanced-by-ze4ever-98) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/klinger-oscillator-for-crypto-enhanced-by-ze4ever-98) |
 | **Source file** | [Klinger Oscillator For Crypto Enhanced by Ze4ever.indie5](Klinger%20Oscillator%20For%20Crypto%20Enhanced%20by%20Ze4ever.indie5) |
 
 ## Overview
@@ -153,7 +153,7 @@ No, the Klinger Oscillator is a classic non-repainting indicator. The `Change` a
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/klinger-oscillator-for-crypto-enhanced-by-ze4ever-98).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/klinger-oscillator-for-crypto-enhanced-by-ze4ever-98).
 
 ```python
 # indie:lang_version = 5

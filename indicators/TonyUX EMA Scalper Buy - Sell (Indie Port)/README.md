@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
 | **Original** | Original indicator “TonyUX EMA Scalper – Buy / Sell” Author: tux |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/tonyux-ema-scalper-buy-sell-indie-port-72) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/tonyux-ema-scalper-buy-sell-indie-port-72) |
 | **Source file** | [TonyUX EMA Scalper Buy - Sell (Indie Port).indie5](TonyUX%20EMA%20Scalper%20Buy%20-%20Sell%20(Indie%20Port).indie5) |
 
 ## Overview
@@ -148,7 +148,7 @@ The indicator operates on the chart's current timeframe. To use a different time
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/tonyux-ema-scalper-buy-sell-indie-port-72).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/tonyux-ema-scalper-buy-sell-indie-port-72).
 
 ```python
 # indie:lang_version = 5

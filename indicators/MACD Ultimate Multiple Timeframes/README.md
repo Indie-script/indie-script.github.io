@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @dr_jones on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/script/OQx7vju0-MacD-Custom-Indicator-Multiple-Time-Frame-All-Available-Options/ created by @ChrisMoody |
 | **License** | MPL-2.0 (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/macd-ultimate-multiple-timeframes-29) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/macd-ultimate-multiple-timeframes-29) |
 | **Source file** | [MACD Ultimate Multiple Timeframes.indie5](MACD%20Ultimate%20Multiple%20Timeframes.indie5) |
 
 ## Overview
@@ -209,7 +209,7 @@ Ensure both 'Show MacD & Signal Line?' and 'Show Dots When MacD Crosses Signal L
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/macd-ultimate-multiple-timeframes-29).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/macd-ultimate-multiple-timeframes-29).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/script/OQx7vju0-MacD-Custom-Indicator-Multiple-Time-Frame-All-Available-Options/ created by @ChrisMoody

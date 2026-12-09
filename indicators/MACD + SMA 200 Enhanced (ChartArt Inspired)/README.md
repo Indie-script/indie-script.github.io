@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/macd-sma-200-enhanced-chartart-inspired-62) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/macd-sma-200-enhanced-chartart-inspired-62) |
 | **Source file** | [MACD + SMA 200 Enhanced (ChartArt Inspired).indie5](MACD%20+%20SMA%20200%20Enhanced%20(ChartArt%20Inspired).indie5) |
 
 ## Overview
@@ -232,7 +232,7 @@ Inspired by the idea of ChartArt's MACD approach. Not affiliated with or endorse
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/macd-sma-200-enhanced-chartart-inspired-62).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/macd-sma-200-enhanced-chartart-inspired-62).
 
 ```python
 # indie:lang_version = 5

@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/rsi-candles-pro-trend-regime-edition-22) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/rsi-candles-pro-trend-regime-edition-22) |
 | **Source file** | [RSI Candles Pro (Trend Regime Edition).indie5](RSI%20Candles%20Pro%20(Trend%20Regime%20Edition).indie5) |
 
 ## Overview
@@ -203,7 +203,7 @@ Yes, but the RSI slope smoothing with a 3-period EMA may introduce more lag on l
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/rsi-candles-pro-trend-regime-edition-22).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/rsi-candles-pro-trend-regime-edition-22).
 
 ```python
 # indie:lang_version = 5

@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Demos & templates |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | licensed under the MIT License (see the header of the source file) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/custom-vwap-usage-example-of-indie-schedule-class-23) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/custom-vwap-usage-example-of-indie-schedule-class-23) |
 | **Source file** | [Custom VWAP - usage example of indie.Schedule class.indie5](Custom%20VWAP%20-%20usage%20example%20of%20indie.Schedule%20class.indie5) |
 
 ## Overview
@@ -215,7 +215,7 @@ Yes. Select `Session` in the anchor parameter. The reset boundary is then determ
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/custom-vwap-usage-example-of-indie-schedule-class-23).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/custom-vwap-usage-example-of-indie-schedule-class-23).
 
 ```python
 # Copyright (c) 2024 @TakeProfit. All rights reserved.

@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/sma-algorithm-that-accepts-series-length-29) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/sma-algorithm-that-accepts-series-length-29) |
 | **Source file** | [SMA algorithm that accepts 'series' length.indie5](SMA%20algorithm%20that%20accepts%20'series'%20length.indie5) |
 
 ## Overview
@@ -170,7 +170,7 @@ Yes, edit the defaults in `@param.int('short_len', default=12)` and `@param.int(
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/sma-algorithm-that-accepts-series-length-29).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/sma-algorithm-that-accepts-series-length-29).
 
 ```python
 # indie:lang_version = 5

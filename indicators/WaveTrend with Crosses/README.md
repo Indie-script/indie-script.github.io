@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **Original (TradingView)** | [WaveTrend with Crosses [LazyBear]](https://www.tradingview.com/script/jFQn4jYZ-WaveTrend-with-Crosses-LazyBear/) by lonestar108 (LazyBear's WaveTrend) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/wavetrend-with-crosses-51) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/wavetrend-with-crosses-51) |
 | **Source file** | [WaveTrend with Crosses.indie5](WaveTrend%20with%20Crosses.indie5) |
 
 ## Overview
@@ -188,7 +188,7 @@ This Indie script is a derivative work of **WaveTrend with Crosses [LazyBear] by
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/wavetrend-with-crosses-51).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/wavetrend-with-crosses-51).
 
 ```python
 # indie:lang_version = 5

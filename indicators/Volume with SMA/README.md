@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Volume |
 | **Type** | Indicator |
 | **Author** | @juan on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/volume-with-sma-10) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/volume-with-sma-10) |
 | **Source file** | [Volume with SMA.indie5](Volume%20with%20SMA.indie5) |
 
 ## Overview
@@ -124,7 +124,7 @@ The script does not specify a secondary timeframe, so it runs on the chart's pri
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/volume-with-sma-10).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/volume-with-sma-10).
 
 ```python
 # indie:lang_version = 5

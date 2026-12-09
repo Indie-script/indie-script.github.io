@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator |
 | **Author** | @belegendarycapital on TakeProfit |
 | **Original** | Ported to Indie from https://www.tradingview.com/script/I4VXGe18-Saty-Pivot-Ribbon/ created by https://x.com/satymahajan |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/pivot-ribbon-blc-46) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/pivot-ribbon-blc-46) |
 | **Source file** | [Pivot Ribbon {BLC}.indie5](Pivot%20Ribbon%20{BLC}.indie5) |
 
 ## Overview
@@ -186,7 +186,7 @@ This Indie script is a derivative work of **Saty Pivot Ribbon by Saty Mahajan** 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/pivot-ribbon-blc-46).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/pivot-ribbon-blc-46).
 
 ```python
 # Ported to Indie from https://www.tradingview.com/script/I4VXGe18-Saty-Pivot-Ribbon/ created by https://x.com/satymahajan

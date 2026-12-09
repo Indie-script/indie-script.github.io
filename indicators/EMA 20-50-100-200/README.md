@@ -8,7 +8,7 @@ category: moving-averages
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Moving averages |
 | **Type** | Indicator, port from Pine Script |
 | **Original** | EMA 20/50/100/200 by drsweets (Pine Script) |

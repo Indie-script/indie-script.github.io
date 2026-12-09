@@ -1,5 +1,5 @@
 #education purpose
-#created by @insurgent https://takeprofit.com/@insurgent
+#created by @insurgent https://charting.com/@insurgent
 # indie:lang_version = 4
 import math
 from indie import indicator, param, plot, color, Plot, MutSeriesF, Fill, fill, Optional

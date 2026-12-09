@@ -3,7 +3,7 @@
 Indie is the Python-style scripting language of the TakeProfit platform. Pine Script is the scripting language of TradingView. Both let you write custom indicators and trading strategies that run on the platform's servers. This guide compares them from a developer's point of view: syntax, strategies and backtesting, data access, tooling, AI support, publishing, and what it takes to move code from one to the other.
 
 > [!NOTE]
-> This is a community guide, not official documentation. For the authoritative Indie reference, use the [official Indie docs](https://takeprofit.com/docs/indie/Overview). Facts about TradingView and Pine Script reflect our understanding at the time of writing; check [TradingView's documentation](https://www.tradingview.com/pine-script-docs/) for current details.
+> This is a community guide, not official documentation. For the authoritative Indie reference, use the [official Indie docs](https://charting.com/docs/indie/Overview). Facts about TradingView and Pine Script reflect our understanding at the time of writing; check [TradingView's documentation](https://www.tradingview.com/pine-script-docs/) for current details.
 
 ## TL;DR
 
@@ -40,7 +40,7 @@ Indie is a technical analysis language and runtime built for TakeProfit. Every b
 
 Indie is a subset of Python with added syntactic sugar: decorators such as `@indicator`, `@strategy`, `@algorithm`, `@param.int`, and `@plot.line` turn ordinary functions into classes that process series data behind the scenes. If you have written Python, you can read Indie quickly. It is still its own language, and code written in plain Python or Pine Script will not compile without changes.
 
-Indie code runs in a sandbox on TakeProfit's servers. File and socket I/O are not allowed, and execution time and memory are limited. You cannot import numpy, pandas, or TA-Lib. What you can import is the `indie` package and its sub-packages (`indie.algorithms`, `indie.strategies`, `indie.plot`, `indie.drawings`, `indie.math`, `indie.color`, `indie.data`, `indie.schedule`), plus a few modules such as `dataclasses`, `datetime`, `math`, `statistics`, and `sortedcontainers`. See the [library reference](https://takeprofit.com/docs/indie/Library-reference-overview).
+Indie code runs in a sandbox on TakeProfit's servers. File and socket I/O are not allowed, and execution time and memory are limited. You cannot import numpy, pandas, or TA-Lib. What you can import is the `indie` package and its sub-packages (`indie.algorithms`, `indie.strategies`, `indie.plot`, `indie.drawings`, `indie.math`, `indie.color`, `indie.data`, `indie.schedule`), plus a few modules such as `dataclasses`, `datetime`, `math`, `statistics`, and `sortedcontainers`. See the [library reference](https://charting.com/docs/indie/Library-reference-overview).
 
 The workflow is built into the platform: write code in the IDE widget, add the indicator to a chart, put a cloud alert on it, test a strategy in the Strategy/Backtesting widget, and publish the result to the Marketplace.
 
@@ -56,7 +56,7 @@ This section walks through four small scripts. All Indie samples in this guide w
 
 ### Step 1: Open the IDE widget
 
-TakeProfit's workspace is built from widgets. Open the Widget Hub, add the IDE widget, and create a new indicator. See the [IDE overview](https://takeprofit.com/docs/guide/platform/ide-widget/IDE-overview) for details.
+TakeProfit's workspace is built from widgets. Open the Widget Hub, add the IDE widget, and create a new indicator. See the [IDE overview](https://charting.com/docs/guide/platform/ide-widget/IDE-overview) for details.
 
 ### Step 2: A minimal indicator
 
@@ -182,9 +182,9 @@ class Main(MainStrategyContext):
 ```
 
 > [!NOTE]
-> Per the current docs, take-profit and stop-loss can be attached only to limit and stop-limit entry orders, not to market orders. Strategies can trade only one instrument at a time (they can still read other instruments through `calc_on`). Order changes take effect on the next `calc()` call, not immediately. See [Strategies overview](https://takeprofit.com/docs/indie/Strategies/Strategies-overview) and [Orders](https://takeprofit.com/docs/indie/Strategies/Orders).
+> Per the current docs, take-profit and stop-loss can be attached only to limit and stop-limit entry orders, not to market orders. Strategies can trade only one instrument at a time (they can still read other instruments through `calc_on`). Order changes take effect on the next `calc()` call, not immediately. See [Strategies overview](https://charting.com/docs/indie/Strategies/Strategies-overview) and [Orders](https://charting.com/docs/indie/Strategies/Orders).
 
-The Strategy/Backtesting widget reports, among others, total P&L, win rate, profit factor, expectancy, max drawdown, Sharpe, Sortino and Calmar ratios, daily Value at Risk, and a trade-by-trade log. The amount of history available to a backtest depends on your plan (the docs give 5,000 candles on the free plan and 20,000 on the paid All-In plan at the time of writing). See [Strategy tester and backtesting](https://takeprofit.com/docs/guide/platform/backtesting-widget/backtest-widget).
+The Strategy/Backtesting widget reports, among others, total P&L, win rate, profit factor, expectancy, max drawdown, Sharpe, Sortino and Calmar ratios, daily Value at Risk, and a trade-by-trade log. The amount of history available to a backtest depends on your plan (the docs give 5,000 candles on the free plan and 20,000 on the paid All-In plan at the time of writing). See [Strategy tester and backtesting](https://charting.com/docs/guide/platform/backtesting-widget/backtest-widget).
 
 TradingView's Strategy Tester is the established counterpart for Pine Script strategies, and it is a mature, widely used tool. If deep backtesting history and a large pool of shared strategies matter to you, compare both for your own instruments.
 
@@ -192,7 +192,7 @@ TradingView's Strategy Tester is the established counterpart for Pine Script str
 
 ### Syntax and learning curve
 
-Indie supports top-level function definitions, `if`/`for`/`while`, `int` (32-bit signed), `float` (64-bit), `bool`, `str`, typed `list[T]` and `dict[K, V]` containers, tuple pairs, basic f-strings (`{x}` and `{x:.2f}`), simple classes, and `raise`. Variables use block-level scoping, like C or Java, rather than Python's function-level scoping. The compiler infers types where it can and asks for explicit annotations elsewhere. Not supported yet: nested functions, lambdas, generator expressions and comprehensions, `try`/`except`, `with`, and `set`, `queue` and `deque` containers. See [Indie vs. Python](https://takeprofit.com/docs/indie/Language-differences-with-Python).
+Indie supports top-level function definitions, `if`/`for`/`while`, `int` (32-bit signed), `float` (64-bit), `bool`, `str`, typed `list[T]` and `dict[K, V]` containers, tuple pairs, basic f-strings (`{x}` and `{x:.2f}`), simple classes, and `raise`. Variables use block-level scoping, like C or Java, rather than Python's function-level scoping. The compiler infers types where it can and asks for explicit annotations elsewhere. Not supported yet: nested functions, lambdas, generator expressions and comprehensions, `try`/`except`, `with`, and `set`, `queue` and `deque` containers. See [Indie vs. Python](https://charting.com/docs/indie/Language-differences-with-Python).
 
 Pine Script has its own syntax that resembles no mainstream language exactly; it is compact and designed around series data, so a simple indicator is only a few lines. Pine v5 and later also support user-defined types, methods, and libraries.
 
@@ -315,15 +315,15 @@ class Main(MainContext):
         return self._ext_close[0]
 ```
 
-The URL above is a placeholder; point it at your own file. Scripts that use external data cannot be published to the Marketplace and stay private to your account. File format, size limits, and the feed protocol are described in the [External data docs](https://takeprofit.com/docs/indie/External-data/External-data-overview).
+The URL above is a placeholder; point it at your own file. Scripts that use external data cannot be published to the Marketplace and stay private to your account. File format, size limits, and the feed protocol are described in the [External data docs](https://charting.com/docs/indie/External-data/External-data-overview).
 
 ### Volume Footprint and TPO data
 
-Indie can request Volume Footprint and TPO (Market Profile) profiles for the chart instrument, for example to plot the point of control or calculate buy-sell delta. On the platform side, the chart supports Volume Footprint and TPO chart types and a Liquidity Heatmap overlay. See [Volume Footprint profiles](https://takeprofit.com/docs/indie/Profile-data/Volume-Footprint-profiles) and [TPO profiles](https://takeprofit.com/docs/indie/Profile-data/TPO-profiles).
+Indie can request Volume Footprint and TPO (Market Profile) profiles for the chart instrument, for example to plot the point of control or calculate buy-sell delta. On the platform side, the chart supports Volume Footprint and TPO chart types and a Liquidity Heatmap overlay. See [Volume Footprint profiles](https://charting.com/docs/indie/Profile-data/Volume-Footprint-profiles) and [TPO profiles](https://charting.com/docs/indie/Profile-data/TPO-profiles).
 
 ### Schedules and sessions
 
-Indie has an `indie.schedule` package and documentation for trading sessions and schedules. See [Schedules and Trading Sessions](https://takeprofit.com/docs/indie/Schedules-and-Trading-Sessions).
+Indie has an `indie.schedule` package and documentation for trading sessions and schedules. See [Schedules and Trading Sessions](https://charting.com/docs/indie/Schedules-and-Trading-Sessions).
 
 ### AI and MCP tooling
 
@@ -333,21 +333,21 @@ TakeProfit ships three AI entry points for Indie development:
 - **The MCP server** (`https://mcp.takeprofit.com/mcp`) connects clients such as Claude, Codex, Cursor, and VS Code to the Indie compiler, the docs, the built-in and Marketplace indicator search, your private scripts, your alerts, and your watchlists. The assistant can compile and run a script on real market data before handing it over.
 - **Alerts through AI:** since v5.16 the AI can create, edit, pause, and delete alerts, including alerts on a private indicator that was never published.
 
-According to the docs, writing Indie code with the platform's AI requires a paid plan or your own API key, and the MCP server runs on your AI application's own subscription. See [TakeProfit AI](https://takeprofit.com/docs/guide/platform/ai-assistant/AI-assistant-overview) and the [MCP setup guide](https://takeprofit.com/docs/guide/platform/ai-assistant/Mcp-server-guide).
+According to the docs, writing Indie code with the platform's AI requires a paid plan or your own API key, and the MCP server runs on your AI application's own subscription. See [charting.com AI](https://charting.com/docs/guide/platform/ai-assistant/AI-assistant-overview) and the [MCP setup guide](https://charting.com/docs/guide/platform/ai-assistant/Mcp-server-guide).
 
 Pine Script developers use general-purpose LLMs and third-party tools. Whether those can validate code against TradingView's own compiler depends on the tool; we have not evaluated them here.
 
 ### Alerts and automation
 
-Cloud alerts can fire on price and on indicator values, including your own scripts, and can notify through the platform, email, Telegram, and webhooks. Limits depend on the plan: the docs list 1 alert (up to 3 months) for free users and up to 400 non-expiring alerts on All-In, and say webhook notifications are rate limited. See [Alert limitations and delivery](https://takeprofit.com/docs/guide/alerts/Alert-limitations-delivery-history). TradingView also has alerts and webhooks; check its documentation for current limits.
+Cloud alerts can fire on price and on indicator values, including your own scripts, and can notify through the platform, email, Telegram, and webhooks. Limits depend on the plan: the docs list 1 alert (up to 3 months) for free users and up to 400 non-expiring alerts on All-In, and say webhook notifications are rate limited. See [Alert limitations and delivery](https://charting.com/docs/guide/alerts/Alert-limitations-delivery-history). TradingView also has alerts and webhooks; check its documentation for current limits.
 
 ### Trading, brokers, and data
 
-TakeProfit's trading integrations are listed on its [Brokers and exchanges](https://takeprofit.com/docs/guide/trading/brokers) page: at the time of writing, Bybit (crypto spot and derivatives) and Lime Trading (US stocks and ETFs) are live, while Binance and Exness are listed as coming soon. Market data comes from direct exchange feeds for some venues and from an aggregator for others; see [Markets We Cover](https://takeprofit.com/docs/guide/market-data/Market-data-overview). TradingView supports a wider range of brokers; compare the lists for your own markets.
+TakeProfit's trading integrations are listed on its [Brokers and exchanges](https://charting.com/docs/guide/trading/brokers) page: at the time of writing, Bybit (crypto spot and derivatives) and Lime Trading (US stocks and ETFs) are live, while Binance and Exness are listed as coming soon. Market data comes from direct exchange feeds for some venues and from an aggregator for others; see [Markets We Cover](https://charting.com/docs/guide/market-data/Market-data-overview). TradingView supports a wider range of brokers; compare the lists for your own markets.
 
 ### Marketplace and monetization
 
-Indicators can be published to the TakeProfit Marketplace after moderation, free or at a price chosen by the author, with open or closed source. The docs state an 80% author share on sales to platform users (100% on referred users or for Maxx Rewards members), and a payout threshold of $200 on the cash rewards balance. Rules, review times, and eligibility are in [Sell Your Indicators](https://takeprofit.com/docs/guide/monetization-tools/Sell-your-indicators). TradingView has its own publishing and moderation rules, which differ; check them before deciding.
+Indicators can be published to the TakeProfit Marketplace after moderation, free or at a price chosen by the author, with open or closed source. The docs state an 80% author share on sales to platform users (100% on referred users or for Maxx Rewards members), and a payout threshold of $200 on the cash rewards balance. Rules, review times, and eligibility are in [Sell Your Indicators](https://charting.com/docs/guide/monetization-tools/Sell-your-indicators). TradingView has its own publishing and moderation rules, which differ; check them before deciding.
 
 ### Stability and versioning
 
@@ -543,7 +543,7 @@ Neither language locks in your *ideas*. The logic of an indicator usually surviv
 
 ### Is Indie only for indicators?
 
-No. Indie supports strategies (`@strategy`) and backtesting since early 2026, plus tables, dictionaries, external data, and more. See the [changelog](https://takeprofit.com/docs/indie/Changelog).
+No. Indie supports strategies (`@strategy`) and backtesting since early 2026, plus tables, dictionaries, external data, and more. See the [changelog](https://charting.com/docs/indie/Changelog).
 
 ### Is Indie the same as Python?
 
@@ -571,7 +571,7 @@ Yes: public HTTPS CSV files and live WebSocket/SSE feeds, with limits described 
 
 ### Does Indie have an AI assistant?
 
-Yes. There is an AI chat, an assistant inside the IDE, and an MCP server for external AI clients. See the [MCP setup guide](https://takeprofit.com/docs/guide/platform/ai-assistant/Mcp-server-guide).
+Yes. There is an AI chat, an assistant inside the IDE, and an MCP server for external AI clients. See the [MCP setup guide](https://charting.com/docs/guide/platform/ai-assistant/Mcp-server-guide).
 
 ### Is Indie free to use?
 
@@ -579,7 +579,7 @@ TakeProfit has a free plan, and some features (such as larger limits and Indie A
 
 ### Can I publish and sell indicators?
 
-Yes, through the Marketplace after moderation. Revenue share, payout rules, and eligibility are in the [Sell Your Indicators](https://takeprofit.com/docs/guide/monetization-tools/Sell-your-indicators) guide.
+Yes, through the Marketplace after moderation. Revenue share, payout rules, and eligibility are in the [Sell Your Indicators](https://charting.com/docs/guide/monetization-tools/Sell-your-indicators) guide.
 
 ### Can Pine Script run outside TradingView?
 

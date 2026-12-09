@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator, port from Pine Script |
 | **Original** | RSI cyclic smoothed v2 by whentotrade / Lars von Thienen (Pine Script v4) |

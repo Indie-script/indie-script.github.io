@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Demos & templates |
 | **Type** | Indicator |
 | **Author** | @TakeProfit on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/green-red-bar-counts-usage-example-of-indie-mutseries-t-generic-class-94) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/green-red-bar-counts-usage-example-of-indie-mutseries-t-generic-class-94) |
 | **Source file** | [Green-Red Bar Counts - usage example of indie.MutSeriesT generic class.indie5](Green-Red%20Bar%20Counts%20-%20usage%20example%20of%20indie.MutSeriesT%20generic%20class.indie5) |
 
 ## Overview
@@ -123,7 +123,7 @@ No. The indicator uses `close[0]` and `open[0]` for the current bar only; once t
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/green-red-bar-counts-usage-example-of-indie-mutseries-t-generic-class-94).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/green-red-bar-counts-usage-example-of-indie-mutseries-t-generic-class-94).
 
 ```python
 # indie:lang_version = 5

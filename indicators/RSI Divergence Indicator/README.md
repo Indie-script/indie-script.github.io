@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/rsi-divergence-indicator-92) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/rsi-divergence-indicator-92) |
 | **Source file** | [RSI Divergence Indicator.indie5](RSI%20Divergence%20Indicator.indie5) |
 
 ## Overview
@@ -121,7 +121,7 @@ Yes, the indicator works on any timeframe. However, the default periods may need
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/rsi-divergence-indicator-92).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/rsi-divergence-indicator-92).
 
 ```python
 # indie:lang_version = 5

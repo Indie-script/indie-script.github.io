@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @insurgent on TakeProfit |
@@ -13,7 +13,7 @@
 | **Original license** | MPL-2.0 |
 | **Original source** | [ADX and DI (SMA+Wilder).pinescript4](ADX%20and%20DI%20(SMA+Wilder).pinescript4) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/adx-and-di-sma-wilder-82) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/adx-and-di-sma-wilder-82) |
 | **Source file** | [ADX and DI (SMA+Wilder).indie5](ADX%20and%20DI%20(SMA+Wilder).indie5) |
 
 ## Overview
@@ -208,7 +208,7 @@ This Indie script is a derivative work of **ADX and DI by BeikabuOyaji** on Trad
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/adx-and-di-sma-wilder-82).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/adx-and-di-sma-wilder-82).
 
 ```python
 # indie:lang_version = 5

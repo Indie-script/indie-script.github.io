@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Oscillators |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/elliott-wave-oscillator-ewo-pro-validated-twin-peaks-78) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/elliott-wave-oscillator-ewo-pro-validated-twin-peaks-78) |
 | **Source file** | [Elliott Wave Oscillator (EWO) Pro - Validated Twin Peaks.indie5](Elliott%20Wave%20Oscillator%20(EWO)%20Pro%20-%20Validated%20Twin%20Peaks.indie5) |
 
 ## Overview
@@ -283,7 +283,7 @@ Yes, set use_sma=True. This changes the underlying moving averages from EMA to S
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/elliott-wave-oscillator-ewo-pro-validated-twin-peaks-78).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/elliott-wave-oscillator-ewo-pro-validated-twin-peaks-78).
 
 ```python
 # indie:lang_version = 5

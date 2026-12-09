@@ -5,12 +5,12 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Candlestick patterns |
 | **Type** | Indicator |
 | **Author** | @chartjunkie on TakeProfit |
 | **License** | MIT |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/price-action-bar-patterns-50) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/price-action-bar-patterns-50) |
 | **Source file** | [Price Action Bar Patterns.indie5](Price%20Action%20Bar%20Patterns.indie5) |
 
 ## Overview
@@ -178,7 +178,7 @@ Inspired by the idea of Chris Moody's Price Action Bars. Not affiliated with or 
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/price-action-bar-patterns-50).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/price-action-bar-patterns-50).
 
 ```python
 # indie:lang_version = 5

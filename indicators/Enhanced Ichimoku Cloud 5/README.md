@@ -5,14 +5,14 @@
 | | |
 | --- | --- |
 | **Language** | Indie Script v5 |
-| **Platform** | [TakeProfit](https://takeprofit.com) |
+| **Platform** | [charting.com](https://charting.com) |
 | **Category** | Trend |
 | **Type** | Indicator |
 | **Author** | @pavel_medvedev on TakeProfit |
 | **Original** | Originally created by ChrisMoody for Pine Script (10/20/2014). |
 | **Original (TradingView)** | [CM Enhanced Ichimoku Cloud V5](https://www.tradingview.com/scripts/chrismoody/) by ChrisMoody (author's script list; the original page was not located) |
 | **License** | [MPL-2.0](https://mozilla.org/MPL/2.0/) (derivative work) |
-| **Live script** | [Open on TakeProfit](https://takeprofit.com/indicator/enhanced-ichimoku-cloud-5-87) |
+| **Live script** | [Open on charting.com](https://charting.com/indicator/enhanced-ichimoku-cloud-5-87) |
 | **Source file** | [Enhanced Ichimoku Cloud 5.indie5](Enhanced%20Ichimoku%20Cloud%205.indie5) |
 
 ## Overview
@@ -201,7 +201,7 @@ This Indie script is a derivative work of **CM Enhanced Ichimoku Cloud V5 by Chr
 
 ## Full source code
 
-Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://takeprofit.com/indicator/enhanced-ichimoku-cloud-5-87).
+Indie Script v5, as published on TakeProfit. Copy it into the platform's script editor or [open the live script](https://charting.com/indicator/enhanced-ichimoku-cloud-5-87).
 
 ```python
 # indie:lang_version = 5

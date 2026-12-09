@@ -29,7 +29,7 @@ Welcome to the unofficial GitHub hub for the **Indie Language** (Indie Script) �
 
 ### What is Indie?
 ![Indie Script Ide + Panel](image-2.png)
-**Indie Script** is a domain-specific programming language designed by [TakeProfit](https://takeprofit.com) for building technical indicators, visual overlays, and trading logic inside their charting platform. It is:
+**Indie Script** is a domain-specific programming language designed by [charting.com](https://charting.com) for building technical indicators, visual overlays, and trading logic inside their charting platform. It is:
 
 * **Pythonic**: Uses familiar `def`, `if`, `for`, and `import` syntax
 * **Indicator-first**: Built for plotting, visual markers, multi-timeframe logic
@@ -81,15 +81,15 @@ If you're coming from **TradingView's Pine Script™**, Indie might feel familia
 
 ## Indie Script Language Resources
 
-[Indie language official docs](https://takeprofit.com/docs/indie/What-is-Indie)
+[Indie language official docs](https://charting.com/docs/indie/What-is-Indie)
 
 ## Indicators
 
 [Education indicators](https://github.com/pavkopavlo/Indie-language-code-examples/tree/master/indicators)
 
-[Community Indicators](https://takeprofit.com/indicators)
+[Community Indicators](https://charting.com/indicators)
 
-[Platform Built-in Indicators](https://takeprofit.com/docs/indie/Code-examples/built-in-indicators)
+[Platform Built-in Indicators](https://charting.com/docs/indie/Code-examples/built-in-indicators)
 
 
 ## FAQ / Issues
@@ -112,7 +112,7 @@ If you're coming from **TradingView's Pine Script™**, Indie might feel familia
 
 [Discord](https://discord.gg/WVk8TjwU7p)
 [Reddit TakeProfit](https://www.reddit.com/r/TakeProfit/) / [Reddit Indie Script](https://www.reddit.com/r/IndieLang/)
-[Platform's community feed](https://takeprofit.com/feed)
+[Platform's community feed](https://charting.com/feed)
 
 ## Contributing to This Guide
 
