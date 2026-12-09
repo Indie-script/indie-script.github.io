@@ -56,13 +56,13 @@ Welcome to the unofficial community hub for the **Indie Language** (Indie Script
 * **Stock screener.** Fundamentals and price data for about 5,000 US stocks, as a table, a list or a heatmap.
 * **Community.** Posts with live charts, a feed, shared screeners and a mobile platform for alerts on the go.
 
-Platform guides live in the [official TakeProfit docs](https://charting.com/docs/guide/getting-started/Overview).
+Platform guides live in the [official charting.com docs](https://charting.com/docs/guide/getting-started/Overview).
 
 ## What is Indie?
 
 ![Indie Script Ide + Panel](image-2.png)
 
-**Indie** is a technical-analysis programming language and runtime designed by [TakeProfit](https://charting.com). Every built-in indicator on the platform is written in Indie, and you can fork any of them. It is:
+**Indie** is a technical-analysis programming language and runtime designed by [charting.com](https://charting.com). Every built-in indicator on the platform is written in Indie, and you can fork any of them. It is:
 
 * **Pythonic.** A subset of Python (`def`, `class`, `if`, `for`, `import`) plus decorators such as `@indicator`, `@param` and `@plot`.
 * **Server-side.** Your code runs sandboxed on TakeProfit servers, so a heavy indicator over a long history never freezes the browser tab, and alerts keep watching with every tab closed.
@@ -158,7 +158,7 @@ If you are coming from **TradingView's Pine Script™**, Indie feels familiar in
 
 <div class="md-links">
   <a class="md-link" href="{{ '/indicators/' | relative_url }}"><strong>Indicator catalog</strong><span>Indie and Pine source side by side, by category</span></a>
-  <a class="md-link" href="https://charting.com/indicators"><strong>Community indicators</strong><span>The TakeProfit Marketplace</span></a>
+  <a class="md-link" href="https://charting.com/indicators"><strong>Community indicators</strong><span>The charting.com Marketplace</span></a>
   <a class="md-link" href="https://github.com/pavkopavlo/Indie-language-code-examples/tree/master/indicators"><strong>Educational examples</strong><span>Small indicators for learning, on GitHub</span></a>
 </div>
 
